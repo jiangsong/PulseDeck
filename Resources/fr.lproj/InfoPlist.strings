@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "PulseDeck";
+"NSLocationUsageDescription" = "PulseDeck utilise votre position approximative pour afficher la météo locale et les heures de lever et de coucher du Soleil et de la Lune. Si vous activez l’affichage du nom du réseau Wi-Fi, PulseDeck utilise la localisation pour lire le nom du réseau connecté.";
+"NSLocationWhenInUseUsageDescription" = "PulseDeck utilise votre position approximative pour afficher la météo locale et les heures de lever et de coucher du Soleil et de la Lune. Si vous activez l’affichage du nom du réseau Wi-Fi, PulseDeck utilise la localisation pour lire le nom du réseau connecté.";
+"NSCalendarsUsageDescription" = "PulseDeck peut afficher vos prochains événements de calendrier à côté des horloges mondiales.";
+"NSCalendarsFullAccessUsageDescription" = "PulseDeck peut afficher vos prochains événements de calendrier à côté des horloges mondiales.";

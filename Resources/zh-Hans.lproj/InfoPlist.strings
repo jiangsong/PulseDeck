@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "PulseDeck";
+"NSLocationUsageDescription" = "PulseDeck 使用大致位置显示本地天气与日月升落时间。启用 Wi-Fi 名称功能时，定位服务也允许 PulseDeck 读取所连接的 Wi-Fi 网络名称。";
+"NSLocationWhenInUseUsageDescription" = "PulseDeck 使用大致位置显示本地天气与日月升落时间。启用 Wi-Fi 名称功能时，定位服务也允许 PulseDeck 读取所连接的 Wi-Fi 网络名称。";
+"NSCalendarsUsageDescription" = "PulseDeck 可以在世界时钟旁显示即将开始的日程。";
+"NSCalendarsFullAccessUsageDescription" = "PulseDeck 可以在世界时钟旁显示即将开始的日程。";

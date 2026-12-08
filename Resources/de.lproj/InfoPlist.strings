@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "PulseDeck";
+"NSLocationUsageDescription" = "PulseDeck verwendet deinen ungefähren Standort für das lokale Wetter sowie die Auf- und Untergangszeiten von Sonne und Mond. Wenn du die Anzeige von WLAN-Namen aktivierst, benötigt PulseDeck Zugriff auf die Ortungsdienste, um den Namen des verbundenen Netzes zu lesen.";
+"NSLocationWhenInUseUsageDescription" = "PulseDeck verwendet deinen ungefähren Standort für das lokale Wetter sowie die Auf- und Untergangszeiten von Sonne und Mond. Wenn du die Anzeige von WLAN-Namen aktivierst, benötigt PulseDeck Zugriff auf die Ortungsdienste, um den Namen des verbundenen Netzes zu lesen.";
+"NSCalendarsUsageDescription" = "PulseDeck kann anstehende Termine neben deinen Weltuhren anzeigen.";
+"NSCalendarsFullAccessUsageDescription" = "PulseDeck kann anstehende Termine neben deinen Weltuhren anzeigen.";

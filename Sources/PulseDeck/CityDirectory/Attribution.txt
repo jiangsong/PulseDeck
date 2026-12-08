@@ -1,0 +1,9 @@
+City names, aliases, administrative regions, coordinates, and time zones from GeoNames.
+https://www.geonames.org/
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+PulseDeck extracts selected columns, joins first-level administrative names, and groups the records by country.
+Original datasets: https://download.geonames.org/export/dump/
+admin1CodesASCII.txt SHA-256 2e4867f5397acb056ea26377601b57af37cb4c81399770225018e9e439e91ad3
+cities500.zip SHA-256 29fec9cb0b35f3a9252de6187a5639b7b1f503321838119e0505da4f18eadd90

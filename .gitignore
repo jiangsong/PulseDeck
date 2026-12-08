@@ -1,0 +1,24 @@
+# Swift Package Manager & build artifacts
+.build/
+.swiftpm/
+dist/
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+
+# macOS & editor metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local runtime & automation logs
+*.log
+craft.json
+feed.json
+usage.json
+build-activity.log

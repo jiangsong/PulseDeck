@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "PulseDeck";
+"NSLocationUsageDescription" = "PulseDeckは、おおよその位置情報を使って現地の天気、日の出・日の入り、月の出・月の入りを表示します。Wi-Fiネットワーク名の表示を有効にした場合は、位置情報サービスの許可を使って接続中のネットワーク名を取得します。";
+"NSLocationWhenInUseUsageDescription" = "PulseDeckは、おおよその位置情報を使って現地の天気、日の出・日の入り、月の出・月の入りを表示します。Wi-Fiネットワーク名の表示を有効にした場合は、位置情報サービスの許可を使って接続中のネットワーク名を取得します。";
+"NSCalendarsUsageDescription" = "PulseDeckは、世界時計の横に今後の予定を表示できます。";
+"NSCalendarsFullAccessUsageDescription" = "PulseDeckは、世界時計の横に今後の予定を表示できます。";

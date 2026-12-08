@@ -1,0 +1,5 @@
+module Telemetry {
+    header "Telemetry.h"
+    link "pcap"
+    export *
+}

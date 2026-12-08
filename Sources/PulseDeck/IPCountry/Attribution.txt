@@ -1,0 +1,13 @@
+IP Geolocation by DB-IP
+https://db-ip.com/
+
+Data: DB-IP IP to Country Lite, November 2026
+https://db-ip.com/db/download/ip-to-country-lite
+Source: https://download.db-ip.com/free/dbip-country-lite-2026-11.csv.gz
+Source CSV SHA-1: e2061015c43ec91c94a12191a6a613279eb94c0c
+
+Licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Converted from the original CSV to the IPCT1 binary range format.
+Adjacent ranges with the same code are combined and gaps return no country.

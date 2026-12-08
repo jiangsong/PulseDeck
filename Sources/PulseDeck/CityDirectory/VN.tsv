@@ -1,0 +1,916 @@
+1566083	Ho Chi Minh City	10.82302	106.62965	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Cathair Ho Chi Minh,Cidade de Ho Chi Minh,Ciudad Ho Chi Minh,Gia GJinh,Gia Định,HCM City,HCMC,HCMV,Hcm,Ho Chi Minh,Ho Chi Minh Ville,Ho Chi Minh-borg,Ho Chi Minh-byen,Ho Chi Minh-staden,Ho Chi Minhin kaupunki,Ho Chi Minhstad,Ho Ci Minovo Mesto,Ho Si Min,Ho Si Min Grad,Ho Si Minh-varos,Ho Si Minh-város,Ho Či Minovo Město,Ho Ši Min,Ho Ši Min Grad,Ho-Chi-Minh-Stadt,Ho-Chi-Minh-Ville,Ho-Ci-Min-urbo,Ho-Ĉi-Min-urbo,Hociminovo Mesto,Hosimin,Hosimina,Hosiminh,Hočiminovo Mesto,Hoşimin,Hošimina,Hošiminh,Hô Chi Minh Ville,Hô-Chi-Minh-Ville,Hồ Chí Minhin kaupunki,Khashymin,Kho Shi Min,Khoshimin,Kota Ho Chi Minh,Kota Hồ Chí Minh,SGN,Sai Gon,Saigon,Sajgon,Sayqon,Saïgon,Sài Gòn,T.P. Ho Chi Minh,T.P. Hồ Chí Minh,TP Ho Chi Minh,TPHCM,Thanh pho Ho Chi Minh,Thành phố Hồ Chí Minh,hochimin,hochimin shi,hojjimin,hu zhi ming shi,hw z'y myn syty,mdynt hw tshy mynh,saigon,saygwn,Сайгон,Сајгон,Хашымін,Хо Ши Мин,Хошимин,Хошимін,הו צ'י מין סיטי,سايگون,مدينة هو تشي مينه,サイゴン,ホーチミン,ホーチミン市,胡志明市,호찌민,호치민
+1581130	Hanoi	21.0245	105.84117	Asia/Bangkok	Hanoi	Anoi,Anoy,Anòy,Ganoj,HAN,Ha Noi,Ha Nui,Hanoj,Hanoja,Hanojo,Hanojus,Hanoy,Hanoí,Hanoï,Hanòi,Hanói,Ho-nui-su,Hà Nội,Hò-nui-sṳ,Ke Cho,Kecho,Keicho,Kescio,Kesciò,Khanoj,Kẻ Chợ,Thang Long,Thăng Long,hano'i,hanoi,hanoy,hanwy,hanxy,he nei,he nei shi,hyanaya,khanwy,Ανόι,Ганой,Ханой,Ханој,Հանոյ,האנוי,خانوي,هانوى,هانوي,هانوی,ھانۆی,ہنوئی,हनोई,হ্যানয়,ਹਨੋਈ,ହାନୋଇ,ஹனோய்,ಹಾನೊಯ್,හැනෝයි,ฮานอย,ཧེ་ནོ།,ဟနွိုင်းမြို့,ჰანოი,ሀኖይ,ទីក្រុងហានូយ,Ḥanoi,ハノイ,河內,河內市,하노이
+1581298	Haiphong	20.86481	106.68345	Asia/Bangkok	Hai Phong	HPH,Hai Phong,Hajfong,Hajfongo,Hayfon,Hải Phòng,Khajfon,ha'ipham,ha'iphanga,ha'iphaunga,hai fang shi,haifon,hayfwng,hayfwngh,hayfwnj,hayiፎniግ,hi fxng,Хайфон,هايفونج,هايفونغ,هایفونگ,ہyfwng,ہیفونگ,हाईफांग,হাইফং,ਹਾਈਫੌਂਗ,ไฮฟอง,ሃይፎንግ,ハイフォン,海防市
+1586203	Cần Thơ	10.03711	105.78825	Asia/Ho_Chi_Minh	Can Tho City	Can Tho,Kan Tho,Kan Tkho,VCA,kaina tho,kan thw,kana tho,kani to,kanto,kantw,kyana tho,kyn tھw,qin ju shi,Кан Тхо,كان ثو,کانتو,کین تھو,कैन थो,ক্যান থো,ਕਨ ਥੋ,ካን ቶ,カントー,芹苴市
+1580240	Huế	16.4619	107.59546	Asia/Bangkok	Thừa Thiên Huế Province	Hue,Choue,HUI,Huje,Hujė,Hué,Khjue,Khjueh,Khue,Sun-fa-su,Sun-fa-sṳ,Thanh pho Hue,Thành phố Huế,fue,hi'u,hue,hwyh,hyu,hyw,shun hua,shun hua shi,we,Χουέ,Хуе,Хюе,Хюэ,הואה,هوئه,هيو,ہوائے,ह्यू,হিউ,ਹਿਊ,เว้,ჰუე,ሁwe,ሁዌ,フエ,順化,順化市,顺化市,후에
+1583992	Da Nang	16.06778	108.22083	Asia/Ho_Chi_Minh	Da Nang City	DAD,Danan,Danang,GJa Nang,Thanh Thai Phien,Thành Thái Phien,Tourane,Turan,da nam,da nanga,da naniግ,da nanj,danan,danang,xian gang,Đà Nẵng,Да Нанг,Данан,Дананг,Дананґ,دا نانج,دانانگ,ڈa nang,ڈا نانگ,दा नांग,দা নাং,ਦਾ ਨਾਂਗ,ዳ ናንግ,ダナン,岘港,峴港,다낭
+1587923	Biên Hòa	10.94469	106.82432	Asia/Ho_Chi_Minh	Dong Nai	Bien Hoa,B'en Khoa,Ben Khoa,Bia Hoa,Bien Hoa City,Bienhoa,bi'ena ho'a,bienhoa,biyena hoya,biyeni howa,byan hwa,byn ہwa,Бен Хоа,Бьен Хоа,بيان هوا,بیان هوا,بین ہوا,बिएन होआ,বিয়েন হোয়া,ਬਿਏਨ ਹੋਆ,ብየን ሆዋ,ビエンホア
+1566166	Thanh Hóa	19.8	105.76667	Asia/Bangkok	Thanh Hóa Province	Thanh Hoa,THD,Tan Khoa,Tan'һoa,Than Hoa,Than” Hoa,Tkhan Khoa,Tkhan' Khoa,Tkhan'khaa,Tkhan'khoa,Tʻhanhoa,qing hua shi,tainhoa,tainhoa shi,tan hwa,tana ho'a,tanh hwa,tanhoa,tanhuaia,tani howa,thanha ho'a,thantha hoya,tھan ہwa,Таньһоа,Тањ Хоа,Тхан Хоа,Тхань Хоа,Тханьхаа,Тханьхоа,Թhանհոա,تان هوا,تانه هوا,تھان ہوا,थान्ह होआ,থান্থ হোয়া,ਤਾਨ ਹੋਆ,თანჰუაია,ታን ሆዋ,タインホア市,清化市,타인호아,탄호아
+1562798	Vinh	18.67337	105.69232	Asia/Bangkok	Nghệ An Province	VII,Vin,Vin',Vinis,bhinaha,bin,fynh,rong shi,vina,vinha,vinihi,vuin,wiy,wyn,wyn  wytnam,wynh,Вин,Винь,Вінь,וין,فينه,وین، ویتنام,وینه,وینہ,विन्ह,ভিনহ,ਵਿਨ,วิญ,ቪንህ,ヴィン,荣市,빈
+12382296	Thuận An	10.9239	106.71428	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Thuan An,Tuan An,Туан Ан
+1572151	Nha Trang	12.24507	109.19432	Asia/Ho_Chi_Minh	Khanh Hoa	INhatrang,Kanh-Hoa,NHA,Nacana,Nga-tsong-su,Ngà-tsông-sṳ,Niacangas,Niačangas,Nja Chang,Njachang,naha tranga,nateulang,nha tram,nha trang,nha tranga,nha tranj,nha trng,niha tiraniግ,nyachan,nyajjang,nھa ٹrang,ya cang,ya zhuang,ya zhuang shi,Ņačana,Ња Чанг,Ня Чанг,Нячанг,نها ترانج,نها ترانگ,نها ترنگ,نھا ٹرانگ,न्हा ट्रांग,ন্হা ট্রাং,ਨਹਾ ਤ੍ਰਾਂਗ,ญาจาง,ንሃ ትራንግ,ニャチャン,芽庄市,芽莊,芽莊市,나트랑,냐짱
+1585330	Chợ Lớn	10.753	106.659	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Cho Lon,Sholon,Tjolon,Тёлон
+1904564	Bình Thạnh	10.811	106.706	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Binh Thanh,Bin'tkhan',Биньтхань
+1565019	Thủ Đức	10.84863	106.77209	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Thu GJuc,Thu Duc,Tkhudyk,Тхудык
+1568574	Qui Nhon	13.77648	109.22367	Asia/Ho_Chi_Minh	Gia Lai	Ki N'on,Ki N’on,Kin-hon,Kui Nkhon,Kuinjon,Kwinhon,Qui Nhan,Qui Nhơn,Quinn Yan,Quinton,Quy Nhon,Quy Nhơn,UIH,gui ren shi,kku-inyeon,ku nihoni,ku'i nhana,ku'i nhona,kuinyon,kwyh nhwn,kwyy nhwn,kwyy nہwn,kyu'i nhona,Куи Нхон,Куинён,كويه نهون,کوئی نهون,کوئی نہون,क्यूई न्हॉन,কুই ন্হন,ਕੁਈ ਨ੍ਹੋਨ,ኩ ንሆን,クイニョン,歸仁市,꾸이년
+1562414	Vũng Tàu	10.34599	107.08426	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Vung Tau,Cap-Saint-Jacques,Cape Saint James,Saint James,St. James,VTG,Ville du Cap,Vungtau,Xa Vung Tau,bungttau,buntau,tou dun shi,Вунгтау,ブンタウ,頭 頓市,붕따우
+1583518	Dĩ An	10.90682	106.7694	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Di An,Ди Ан
+1568510	Rạch Giá	10.01245	105.08091	Asia/Ho_Chi_Minh	An Giang	Rach Gia,Lit-ka-su,Li̍t-ka-sṳ,Rac'zja,Rach Zha,Rach Zhia,Racza,Racža,Rat'zja,VKG,Zhac Zhja,di shi shi,lagja,raca ji'a,raca jiya,rach jya,racha gya,raci jiya,rakkuza,ratsh jya,rch gya,sak sa,Жаћ Жја,Ратьзя,Рацьзя,Рач Жа,راتش جيا,راچ جیا,راچا گیا,رچ گیآ,राच जिया,রাচ জিয়া,ਰਾਚ ਜਿਆ,สักซ้า,ራች ጂያ,ラックザー,迪石市,락자
+1591527	Bắc Giang	21.27307	106.1946	Asia/Bangkok	Bac Ninh	Bac Giang,Bakziangas,Bakzjang,Pet-kong,Pet-kông,Phu Lang Thong,Phu Lang Thuong,Phu Long Thuong,Thuong,Vilojati Bak Giang,bagjang,bak gyang,bak zyang,bakuzan,bei jiang shi,Бакзянг,Вилояти Бак Гианг,باک زیانگ,باک گیانگ,バクザン,北江市,박장
+1573517	Nam Định	20.43389	106.17729	Asia/Bangkok	Ninh Binh	Nam GJinh,Nam Din,Nam Din',Nam Dinh,Namdin',Thanh Pho Nam Dinh,Thành Phố Nam Định,nam dyh,nam dynh,nam ڈinہ,nama dina,nama dinaha,nama dinha,namudin,naም dinihi,Нам Динь,Намдинь,نام ديه,نام دینه,نام ڈِنہ,नाम दिन्ह,নাম দিনহ,ਨਾਮ ਡਿਨ,ናም ዲንህ,ナムディン
+1586896	Buôn Ma Thuột	12.66747	108.03775	Asia/Ho_Chi_Minh	Dak Lak	Buon Ma Thuot,BMV,Ban Me Thaut,Ban Me Thnot,Ban Me Thot,Ban Me Thout,Ban Me Thuot,Ban Mê Thuột,Ban-me-Thurt,Benmethout,Buon Ma Tkhuot,Buon Me Thuot,Buôn Mê Thuột,Lac Giao,Lạc Giao,Me Thuot,Metuotas,bu'ona ma thu'ota,buonmatouotto,buʾoni ma tuʾoti,bwwn ma thwt,bwwn ma twt,bwwn ma tھwٹ,Буон Ма Тхуот,بوون ما توت,بوون ما تھوٹ,بوون ما ثوت,बुओन मा थुओत,বুওন মা থুওত,ਬੁਓਨ ਮਾ ਥੁਓਤ,ቡዖን ማ ቱዖት,ブオンマトゥオット
+1566319	Thái Nguyên	21.59422	105.84817	Asia/Bangkok	Thai Nguyen	Thai Nguyen,Taj-Nguen,Thanh Pho Thai Nguyen,Thành Phố Thái Nguyên,Tkhaj Nguen,ta'i nagu'ena,taiguen,tay njwyn,tayi niguyeni,tayy ngwyyn,tha'i n'guyena,tha'i naguyena,tھayy ngwyyں,Тай-Нгуен,Тхай Нгуен,تاي نجوين,تایی نگویین,تھائی نگوئیں,थाई न्गुयेन,থাই নগুয়েন,ਤਾਈ ਨਗੁਏਨ,ታይ ንጉዬን,タイグエン
+1562820	Việt Trì	21.32274	105.40198	Asia/Bangkok	Phu Tho	Viet Tri,V'et Tri,Vietri,betotori,bhiyeta tri,fyt try,vi'eta tri,viyata tri,viyeti tiri,wyt try,wyt ٹry,Вьет Три,فيت تري,ویت تری,ویت ٹری,वियत त्रि,ভিয়েত ত্রি,ਵੀਏਟ ਤ੍ਰੀ,ቪየት ትሪ,ベトトリ
+9645085	Quận Mười	10.76823	106.66632	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Quan Muoi,Kuan Muoi,Q10,Quan 10,Quận 10,Куан Муои
+1565022	Thủ Dầu Một	10.9804	106.6519	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Thu Dau Mot,Phu Cuong,Phú Cường,Thu Dau Mot City,Tkhu Dau Mot,Tkhuzaumot,thu da'u mata,thu da'u mota,thu seiwhmt,thw daw mwt,touzaumotto,tu daው moti,tu long mu shi she,tujeoumos,tw daw mwt,tw dayw mwt,Тху Дау Мот,Тхузаумот,تو دائو موت,تو داو موت,تھو داو مؤت,ثو داو موت,थु दाउ मोत,থু দাউ মট,ਥੁ ਦਾਊ ਮੋਟ,ถูเสิ่วหมต,ቱ ዳው ሞት,トゥーザウモット,土龍木市社,투저우못
+8616121	Đống Đa	21.013	105.825	Asia/Bangkok	Hanoi	GJong GJa,Dong Da,Dongda,Донгда
+1588060	Bến Cát	11.15	106.6	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Ben Cat,Ben Kat,Бен Кат
+1564064	Long Bien	21.03333	105.9	Asia/Bangkok	Hanoi	Long Biên,Лонг Биен
+13405933	Bắc Từ Liêm	21.06532	105.74661	Asia/Ho_Chi_Minh	Hanoi	Bac Tu Liem,Bak Tu Liem,Бак Ту Лием
+9645084	Quận Mười Một	10.76383	106.64355	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Quan Muoi Mot,Kuan Muoi Mot,Q11,Quan 11,Quận 11,Куан Муои Мот
+1571968	Hoa Lư	20.25809	105.97965	Asia/Bangkok	Ninh Binh	Hoa Lu,Nin Bin,Nin' Bin',Ninbinh,Ninh Binh,Ninh Bình,Thanh Pho Ninh Binh,Thành Phố Ninh Bình,nina bina,ninaha binaha,ninbin,ninha binha,ninihi binihi,ninہ binہ,nynh bynh,Нинь Бинь,نينه بينه,نِنہ بِنہ,نینه بینه,निन्ह बिन्ह,নিনহ বিনহ,ਨਿਨ ਬਿਨ,ንንህ ብንህ,ニンビン,닌빈
+9871722	Gia Lâm	21.02	105.939	Asia/Bangkok	Hanoi	Gia Lam,Гиа Лам
+1594308	An Nhơn	13.88579	109.10823	Asia/Ho_Chi_Minh	Gia Lai	An Nhon,An Nkhon,Bhin-Dinh,Bin Din,Binh Dinh,Ан Нхон
+8616127	Hai Bà Trưng	21.01341	105.84772	Asia/Bangkok	Hanoi	Hai Ba Trung,Hai BaTrung,Hai BàTrưng,Khai Ba Trung,Хаи Ба Трунг
+1572532	Nghi Sơn	19.32746	105.82145	Asia/Bangkok	Thanh Hóa Province	Nghi Son,Bien Son,Ngkhi Son,Нгхи Сон
+8531735	Phu Quoc	10.22409	103.97156	Asia/Ho_Chi_Minh	An Giang	Fukuok,Koh Trol,PQC,Phú Quốc,fu guo dao,fukokku dao,pukkog,Фукуок,កោះតរល,កោះត្រល់,フーコック島,富國島,푸꼭
+8616118	Thanh Xuân	20.99472	105.79977	Asia/Bangkok	Hanoi	Thanh Xuan,Tankh Ksuan,Танх Ксуан
+8616113	Cầu Giấy	21.03228	105.80073	Asia/Bangkok	Hanoi	Cau Giay,Kau Giaj,Кау Гиай
+1591449	Bắc Ninh	21.18608	106.07631	Asia/Bangkok	Bac Ninh	Bac Ninh,Bacht Ninh,Bak Nin,Bak Nin',Bak Ninh,baika nina,baika ninha,bak nynh,baka ninha,baki ninihi,bakunin,byk nynہ,Бак Нинь,باك نينه,باک نینه,بیک نینہ,बैक निन्ह,বাক নিন্হ,ਬੈਕ ਨਿਨ,ባክ ንንህ,バクニン
+1570357	Phú Mỹ	10.63333	107.06667	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Phu My,Fu Mij,Фу Мий
+1575627	Long Xuyên	10.38639	105.43518	Asia/Ho_Chi_Minh	An Giang	Long Xuyen,Cholong Xuyen,Chơlong Xuyen,Long Suehn,Long Swiyen,Long-Shuyen,lam juyena,lang zwyin,lang zwyyn,langa ju'ena,langa svena,loniግ zowayini,lwnj swyn,ronguzuen,Лонг Суэн,لانگ زویِن,لانگ زویین,لونج سوين,लांग श्वेन,লং জুয়েন,ਲਾਂਗ ਜੁਏਨ,ሎንግ ዞዋይን,ロングズエン
+1588129	Ba Vì	21.08333	105.38333	Asia/Bangkok	Hanoi	Ba Vi,X. Lung,X. Lũng,Ба Ви
+1568770	Quảng Ngãi	15.12047	108.79232	Asia/Ho_Chi_Minh	Quang Ngai	Quang Ngai,Kang Ngei,Kong-ngi-su,Kuang Ngaj,Kuangngaj,Kvang Ngaj,Kwang Ngai,Kóng-ngi-sṳ,Thanh pho Quang Ngai,Thành phố Quảng Ngãi,Vilojati Kuang Ngaj,guang yi shi,kkwang-eung-ai,koyam enaga'i,ku'anga naga'i,kuangai,kvanga naga'i,kwang ngay,kwang ngayy,kwaniግ nigayi,kwanj njay,Вилояти Куанг Нгай,Кванг Нгај,Куанг Нгай,Куангнгай,كوانج نجاي,کوانگ نگائی,کوانگ نگای,क्वांग नगाई,কোয়াং এনগাই,ਕੁਆਂਗ ਨਗਾਈ,ኳንግ ንጋይ,クアンガイ,廣義市,꽝응아이
+9645072	Quận Sáu	10.7468	106.64903	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Quan Sau,Kuan Sau,Q6,Quan 6,Quận 6,Куан Сау
+1574023	Mỹ Tho	10.36004	106.35996	Asia/Ho_Chi_Minh	Dong Thap	My Tho,Mita,Mitho,ma'i tho,may tw,maya tho,mi to,miso,my thw,myے tھw,Мита,مئے تھو,مای تو,مي ثو,माय थो,মাই থো,ਮਾਈ ਥੋ,ሚ ቶ,ミーソー
+1580410	Hạ Long	20.95045	107.07336	Asia/Bangkok	Quảng Ninh	Ha Long,Hon Cay,Hon Gai,Hon Gay,Hon Goi,Hong Gai,Honggay,Hồng Gai,Khalong,Thanh Pho Ha Long,Thành Phố Hạ Long,VDO,ha lam,ha lang,ha langa,ha lon'ga,ha loniግ,ha lwng,hallong,halwnj,haron shi,xia long shi,Халонг,ها لانگ,ها لونگ,هالونج,ہa lang,ہا لانگ,हा लॉन्ग,হা লং,ਹਾ ਲਾਂਗ,ሃ ሎንግ,ハロン市,下龍市,下龙市,할롱
+1581047	Hà Tĩnh	18.34282	105.90569	Asia/Bangkok	Hà Tĩnh Province	Ha Tinh,Ha Thin,Ha Tin,Ho-tshin-su,Hò-tshin-sṳ,Kha Tin,Kha Tin',Khatin',Thanh Sen,Thành Sen,ha tina,ha tinha,ha tinihi,ha tiy,ha tyn,ha tynh,hatin,hattin,he jing shi,Ха Тин,Ха Тинь,Хатинь,ها تينه,ها تین,ہا تنہ,हा तिन्ह,হা তিন্হ,ਹਾ ਤਿਨ,ห่าติ๋ญ,ሃ ትንህ,ハティン,河靜市,하띤
+1584071	Ðà Lạt	11.94646	108.44193	Asia/Ho_Chi_Minh	Lam Dong	Da Lat,DLI,Da lat,Dalat,da laita,da lat,da lata,da lati,dalat,daratto,Далат,دا لات,دالات,ڈa lat,ڈا لات,दा लैट,দা লাট,ਦਾ ਲਾਟ,ዳ ላት,ダラット
+1560565	Xuân Lộc	10.93333	107.23333	Asia/Ho_Chi_Minh	Dong Nai	Xuan Loc,Ksuan Lok,Xa Xuan Loc,Ксуан Лок
+1582497	Thị Trấn Đông Triều	21.08242	106.5138	Asia/Bangkok	Quảng Ninh	Thi Tran GJong Trieu,Dong Trieu,Thi Tran Dong Trieu,Ti Tran Zong Trieu,Đông Triều,Ти Тран Зонг Триеу
+1581326	Hải Dương	20.94099	106.33302	Asia/Bangkok	Hai Phong	Hai Duong,Hai Doong,Hai dzung,Hai-Doung,Haidong,Haidöng,Khajzyong,Thanh Pho Hai Duong,Thành Phố Hải Dương,Хайзыонг
+8594709	Thành Phố Bà Rịa	10.49626	107.1685	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Thanh Pho Ba Ria,Ba Ria,Bà Rịa,Tanh Fo Ba Ria,Tkhan' Fo Ba Ria,tainfobaria,teʾanihi ፎ ba riya,than fw ba rya,thana pho ba ri'a,thanh fw ba rya,thanha pho ba riya,tھanہ fw ba rya,Тхань Фо Ба Риа,تهانه فو با ریا,تھانہ فو با ریا,ثان فو با ريا,थान्ह फो बा रिया,থান্হ ফো বা রিয়া,ਥਾਨ ਫੋ ਬਾ ਰੀਆ,ተዓንህ ፎ ባ ሪያ,タインフォバリア
+13589354	Phổ Yên	21.41978	105.8899	Asia/Bangkok	Thai Nguyen	Pho Yen,Fo En,Фо Ен
+1567621	Sơn Tây	21.14053	105.50686	Asia/Bangkok	Hanoi	Son Tay,Son-Taj,Sontai,Сон-Тай
+1571951	Ninh Hòa	12.49187	109.12495	Asia/Ho_Chi_Minh	Khanh Hoa	Ninh Hoa,Ninkh Khoa,Нинх Хоа
+1571058	Phan Thiết	10.92889	108.10208	Asia/Ho_Chi_Minh	Lam Dong	Phan Thiet,Fan Thiet,Fan Tkhiet,Fant'et,Fanthit,Fantiet,Fantkh'et,PHH,Phan Tiet,Xa Phan Thiet,fan tyt,fan tyyt,fan tھyt,fantietto,pan qie,phana thi'eta,phana thiyeta,Фан Тхиет,Фантхьет,Фантьет,فان تييت,فان تھیت,فان تیت,फान थिएट,ফান থিয়েত,ਫਾਨ ਥਿਏਟ,ፋni tiyeti,ፋን ትየት,ファンティエット,潘切
+1583478	Điện Bàn	15.88853	108.25447	Asia/Ho_Chi_Minh	Da Nang City	GJien Ban,Dien Ban,Kwang Nam,Quang Nam,Vinh Dien,Vĩnh Điện,Zien Ban,Зиен Бан
+1586443	Cà Mau	9.17682	105.15242	Asia/Ho_Chi_Minh	Ca Mau	Ca Mau,CAH,Camo,Cu Mau,Ka Mau,Kamao,Kamau,Quan Long,Quang Long,Song Kualon,ka ma'u,ka mau,ka maw,ka maው,kamau,kamaw,Ка Мау,Камау,كا ماو,کا ماؤ,کاماو,का मौ,কা মাউ,ਕਾ ਮਾਉ,ካ ማው,カマウ
+7289846	Ba Dinh	21.03652	105.82684	Asia/Bangkok	Hanoi	Ba Dinkh,Ba GJinh,Ba Đình,Ба Динх
+1567788	Sóc Trăng	9.59995	105.97193	Asia/Ho_Chi_Minh	Can Tho City	Soc Trang,Khanh Hong,Khanh Hung,Khánh Hưng,SOA,Shokchang,Sok Chang,Sok Trang,soka tram,soka tranga,soki tiraniግ,sokkuchan,swk trang,swk tranj,swk ٹrang,Сок Чанг,Шокчанг,سوك ترانج,سوک ترانگ,سوک ٹرانگ,सोक ट्रांग,সোক ট্রাং,ਸੋਕ ਤ੍ਰਾਂਗ,ሶክ ትራንግ,ソックチャン
+1585489	Chí Linh	21.06667	106.31667	Asia/Ho_Chi_Minh	Hai Phong	Chi Linh,Chi Linkh,Чи Линх
+9645086	Quận Ba	10.77494	106.68628	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Quan Ba,Kuan Ba,Q3,Quan 3,Quận 3,Куан Ба
+1567069	Tân An	10.53589	106.41366	Asia/Ho_Chi_Minh	Tay Ninh	Tan An,Tan,Tan Am,tan an,tan'an,tana ana,tani ʿeni,Тан,Тан Ан,تان آن,تان ان,तान आन,তান আন,ਤਾਨ ਆਨ,ታን አን,タンアン
+1568212	Sa Dec	10.29085	105.75635	Asia/Ho_Chi_Minh	Dong Thap	Sa Dek,Sa GJec,Sa Đéc,Са Дек
+1586151	Cao Lãnh	10.46017	105.63294	Asia/Ho_Chi_Minh	Dong Thap	Cao Lanh,Kao Lanh,Kao Lankh,Phong Thanh,ka'o lanha,kaoran,kaw lanh,kaw lanہ,kawlanh,kaʿo lanihi,Као Ланх,كاو لانه,کاؤ لانہ,کاولانه,काओ लान्ह,কাও লান্হ,ਕਾਓ ਲਾਂਹ,ካኦ ላንህ,カオラン
+1571067	Phan Rang-Tháp Chàm	11.56432	108.98858	Asia/Ho_Chi_Minh	Khanh Hoa	Phan Rang-Thap Cham,Fan Rang-Tkhap Cham,Fanrang-Tkhaptjam,PHA,Phan Rang,Phan Rang- Thap Cham,Phan Ranh,fan rang-tap cham,fan rang-tھap cham,fan ranj-thab tsham,fanran=tappuchamu,phana ram-thapa cama,phana ranga-thapa cama,Фан Ранг-Тхап Чам,Фанранг-Тхаптям,فان رانج-ثاب تشام,فان رانگ-تاپ چام,فان رانگ-تھاپ چام,फान रांग-थाप चाम,ফান রাং-থাপ চাম,ਫਾਨ ਰਾਂਗ-ਥਾਪ ਚਾਮ,ፋni raniግ-taፕ chaም,ፋን ራንግ-ታፕ ጫም,ファンラン＝タップチャム
+1562818	Việt Yên	21.26667	106.13333	Asia/Ho_Chi_Minh	Bac Ninh	Viet Yen,Distretto di Viet Yen,V'etjen,Viet Yen District,Việt Yên District,Вьетйен,ویت ین ضلع
+1578500	Kon Tum	14.35451	108.00759	Asia/Ho_Chi_Minh	Quang Ngai	Cong Tum,Công Tum,Kontum,Tinh Kontum,Tỉnh Kontum,Контум
+8656376	Thanh Khê	16.0706	108.19102	Asia/Ho_Chi_Minh	Da Nang City	Thanh Khe,Tankh Khe,Танх Хе
+1576633	Lạng Sơn	21.85264	106.76101	Asia/Bangkok	Lạng Sơn Province	Lang Son,Langson,Thanh Pho Lang Son,Thành Phố Lạng Sơn,lang swn,langa sona,laniግ soni,lanj swn,lyam sana,ranguson,Лангсон,لانج سون,لانگ سون,लांग सोन,ল্যাং সন,ਲਾਂਗ ਸੋਨ,ላንግ ሶን,ラングソン
+1565047	Thuận Thanh	21.046	106.079	Asia/Bangkok	Bac Ninh	Thuan Thanh,Tuan Tankh,Туан Танх
+9645071	Quận Bốn	10.76684	106.70574	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Quan Bon,Kuan Bon,Q4,Quan 4,Quận 4,Куан Бон
+1586360	Cẩm Phả	21.01004	107.27345	Asia/Bangkok	Quảng Ninh	Cam Pha,Kamfa,VDO,jin pu shi,kam fa,kamufa,Камфа,كام فا,カムファ,锦普市
+9645073	Quận Năm	10.75567	106.66745	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Quan Nam,Kuan Nam,Q5,Quan 5,Quận 5,Куан Нам
+1562773	Vĩnh Châu	9.32439	105.98006	Asia/Ho_Chi_Minh	Can Tho City	Vinh Chau,Vinkh Chau,Винх Чау
+1570656	Phúc Yên	21.23695	105.70483	Asia/Bangkok	Phu Tho	Phuc Yen,Fuk En,Фук Ен
+12253704	Phú Quốc	10.28715	104.01047	Asia/Ho_Chi_Minh	An Giang	Phu Quoc,Fu Kuok,Фу Куок
+1584242	Thị Trấn Đại Từ	21.63384	105.63766	Asia/Ho_Chi_Minh	Thai Nguyen	Thi Tran GJai Tu,Dai Tu,Thi Tran Dai Tu,Ti Tran Zai Tu,Đại Từ,Ти Тран Заи Ту
+1567032	Tân Châu	10.79832	105.23887	Asia/Ho_Chi_Minh	An Giang	Tan Chau,Тан Чау
+9075789	Long Khánh	10.92655	107.24783	Asia/Ho_Chi_Minh	Dong Nai	Long Khanh,Long Khankh,Лонг Ханх
+1588275	Bảo Lộc	11.54798	107.80772	Asia/Ho_Chi_Minh	Lam Dong	Bao Loc,Ap Thanh Tam,Ban Lao,Baolok,Blao,Cong Hinh,Баолок,Ấp Thánh Tâm
+1566566	Tây Hồ	21.06895	105.81053	Asia/Bangkok	Hanoi	Tay Ho,Taj Kho,Тай Хо
+1582436	Đồng Xoài	11.53495	106.88324	Asia/Ho_Chi_Minh	Dong Nai	GJong Xoai,Ap Dong Xoai,Cong Xoai,Don Luan,Dong Xoa,Dong Xoai,Dong Xoi,Dồng Xoài,Gjong Xoai,Zong Khoaj,gajaunga khu'a'i,gajon'ga khva'i,jiyam khoya'i,jiʾoniግ boyi,jywng khwayy,jywng khwy,jywnj khwy,zonhoai,Зонг Хоай,جيونج خوي,جیونگ خوائی,جیونگ خوی,गजॉन्ग ख्वाई,জিয়ং খোয়াই,ਗਜੌਂਗ ਖੁਆਈ,ጂዖንግ ቦይ,Ấp Đồng Xoài,ゾンホアイ
+1567148	Tam Kỳ	15.57364	108.47403	Asia/Ho_Chi_Minh	Da Nang City	Tam Ky,TMK,Tam Ki,Tanky,tam ky,tama ki,tamuki,taም ki,Там Ки,تام كي,تام کی,तम की,তাম কি,ਤਾਮ ਕੀ,ታም ኪ,タムキー
+1582926	Ðông Hà	16.81625	107.10031	Asia/Bangkok	Quang Tri	Dong Ha,AQT,Dong Kha,Dong Na,GJong Ha,Thi Xa Dong Ha,Thi Xã Ðòng Hà,dam ha,daunga ha,donga ha,donha,doniግ ha,dwng ha,dwnj ha,Đông Hà,Донг Ха,دونج ها,دونگ ها,ڈwng ہa,ڈونگ ہا,डोंग हा,ডং হা,ਡੌਂਗ ਹਾ,ዶንግ ሃ,ドンハー
+1564046	Trảng Bàng	11.02987	106.35751	Asia/Ho_Chi_Minh	Tay Ninh	Trang Bang,Changbang,Чангбанг
+1582173	Đưc Trọng	11.73559	108.3733	Asia/Ho_Chi_Minh	Lam Dong	GJuc Trong,Duc Trong,Dyk Trong,Lien Nghia,Liên Nghĩa,Дык Тронг
+1577995	La Gi	10.65993	107.77206	Asia/Ho_Chi_Minh	Lam Dong	La Ghi,La-Gi,Lag,Lagi,la gy,la jy,laji,luo yi shi she,raji,Ла-Ги,لا جى,لا گی,ラジー,罗夷市社,라지
+1563926	Trà Vinh	9.94719	106.34225	Asia/Ho_Chi_Minh	Vinh Long	Tra Vinh,PHU,Phu Vinh,Phú Vinh,Thanh pho Tra Vinh,Tkhan' Fo Tra Vin',Tra Vin,tan fw tra wynh,tana pho tra vina,tanfotorabin,tani ፎ tira vinihi,thanh fw tra fyn,thanha pho tra vinha,thantha pho tra bhinaha,tھan fw tra winہ,Тхань Фо Тра Винь,تان فو ترا وینه,تھان فو ترا وِنہ,ثانه فو ترا فين,थान्ह फो त्रा विन्ह,থান্থ ফো ট্রা ভিনহ,ਤਾਨ ਫੋ ਤ੍ਰਾ ਵਿਨ,ታን ፎ ትራ ቪንህ,タンフォトラビン
+1565136	Thốt Nốt	10.27213	105.5338	Asia/Ho_Chi_Minh	Can Tho City	Thot Not,Tho Not,Tot Not,Тот Нот
+1591474	Bạc Liêu	9.29414	105.72776	Asia/Ho_Chi_Minh	Ca Mau	Bac Lieu,Bac-Lien,Bach Lieu,Bak Lieu,Bakl'eu,Thanh Pho Bac Lieu,Thành Phố Bạc Liêu,Vinh Loi,Vĩnh Lợi,Бакльеу
+1563281	Tuy Hòa	13.09546	109.32094	Asia/Ho_Chi_Minh	Dak Lak	Tuy Hoa,Chau Thanh,TBB,Thanh pho Tuy Hoa,Thuy Hoa,Thành phố Tuy Hòa,Toy Hoa,Tuikhoa,Tuj Khoa,sui he shi,touihoa,tu'e ho'a,tu'i hoya,tuya ho'a,tuyi howa,tuے ہwa,twy hwa,twyy hwa,Туихоа,Туй Хоа,توي هوا,تویی هوا,تُوے ہوا,तुय होआ,টুই হোয়া,ਤੁਏ ਹੋਆ,ቱይ ሆዋ,トゥイホア,綏和市
+1582190	Đức Phổ	14.81355	108.95931	Asia/Ho_Chi_Minh	Quang Ngai	GJuc Pho,Duc Pho,Pho Duc,Zuk Fo,Зук Фо
+1590900	Thị Trấn Thuận Châu	21.43849	103.69	Asia/Ho_Chi_Minh	Sơn La Province	Thi Tran Thuan Chau,Ban Chieng Ly,Ban Dhieng Ly,Bản Chiêng Lý,Thuan Chau,Ti Tran Tuan Chau,Ти Тран Туан Чау
+1586296	Cần Giuộc	10.60857	106.67135	Asia/Ho_Chi_Minh	Tay Ninh	Can Giuoc,Can Duoc,Can Gioc,Cần Duộc,Kan Giuok,Кан Гиуок
+1578163	Kỳ Anh	18.06243	106.29832	Asia/Bangkok	Hà Tĩnh Province	Ky Anh,Kij Ankh,Кий Анх
+9081327	Hòa Thành	11.28696	106.12936	Asia/Ho_Chi_Minh	Tay Ninh	Hoa Thanh,Khoa Tankh,Хоа Танх
+1586350	Cam Ranh	11.92144	109.15913	Asia/Ho_Chi_Minh	Khanh Hoa	CXR,Cam Linh,Cam Ranh Port,Kamran',Thon Cam Ranh,Thôn Cam Ranh,cheng bu gan ling,jin lan shi,Камрань,城庯柑欞,金兰市
+1581755	Giá Rai	9.23444	105.45833	Asia/Ho_Chi_Minh	Ca Mau	Gia Rai,Xom Gia Rai,Гиа Раи
+12217184	Huyện Lâm Hà	11.81554	108.21444	Asia/Ho_Chi_Minh	Lam Dong	Huyen Lam Ha,Khuen Lam Kha,Lam Ha,Lam Ha District,Lâm Hà,Хуен Лам Ха
+1564555	Tịnh Biên	10.59591	104.93669	Asia/Ho_Chi_Minh	An Giang	Tinh Bien,Tinkh Bien,Тинх Биен
+1586551	Cai Lậy	10.4	106.11667	Asia/Ho_Chi_Minh	Dong Thap	Cai Lay,Kai Laj,Khiem Ich,Khiêm Ích,Каи Лай
+1562693	Vĩnh Long	10.25369	105.9722	Asia/Ho_Chi_Minh	Vinh Long	Vinh Long,Vin' Long,XVL,bhinaha lam,binron,fyn lwnj,vina langa,vinha langa,vinihi loniግ,winہ lang,wynh lang,Винь Лонг,فين لونج,وِنہ لانگ,وینه لانگ,विन्ह लांग,ভিনহ লং,ਵਿਨ ਲਾਂਗ,ቪንህ ሎንግ,ビンロン
+1570449	Phủ Lý	20.54531	105.91221	Asia/Bangkok	Ninh Binh	Phu Ly,Fu Li,Ha-Nam,Phu-li,Thanh Pho Phu Ly,Thành Phố Phủ Lý,furi,fw ly,phu li,Фу Ли,فو لي,فو لی,फु ली,ফু লি,ਫੂ ਲੀ,ፉ li,ፉ ሊ,フーリー
+13680023	Tương Mai	20.9888	105.85525	Asia/Bangkok	Hanoi	Tuong Mai,Туонг Маи
+8616124	Hoàn Kiếm	21.02857	105.85064	Asia/Bangkok	Hanoi	Hoan Kiem,Khoan Kiem,Хоан Кием
+1586357	Cẩm Phả Mines	21.01667	107.3	Asia/Ho_Chi_Minh	Quảng Ninh	Cam Pha Mines,Cam Pha,Cẩm Phả,Kam Fa Mines,Кам Фа Минес
+1566559	Tây Ninh	11.31004	106.09828	Asia/Ho_Chi_Minh	Tay Ninh	Tay Ninh,Tai nin,Taj Nin',Tehjnin',Tei Nin,Vilojati Tej Nin,tainin,tay nynh,tay nynha,taya ninaha,taya ninha,tayi ninihi,te nina,tteoinin,xi ning shi,Вилояти Тей Нин,Тай Нинь,Тэйнинь,Тэйнінь,تاي نينه,تای نینه,تای نینها,تاے ننہ,तय नीन्ह,তায় নিনহ,ਤੇ ਨਿਨ,ታይ ንንህ,タイニン,西寧市,떠이닌
+1582886	Đồng Hới	17.46885	106.62226	Asia/Bangkok	Quang Tri	GJong Hoi,Dong Hoi,Dongkhoj,Kwang Binh,VDH,tong hai shi,Донгхой,同海市
+12166273	Quận Đức Thịnh	10.30989	105.73855	Asia/Ho_Chi_Minh		Quan GJuc Thinh,GJuc Thinh Sa GJec,Kuan Zuk Tinkh,Đức Thịnh Sa Đéc,Куан Зук Тинх
+1581331	Hải Châu	15.91667	108.13333	Asia/Ho_Chi_Minh	Da Nang City	Hai Chau,Khai Chau,Хаи Чау
+1576303	Lào Cai	22.48556	103.97066	Asia/Bangkok	Lao Cai	Lao Cai,Lao Cai Lalawigan,Lao Kaj,Lao Kay,Laokai,Laokaj,Laokajus,Laos,Lo-kie-su,Ló-kiê-sṳ,Vilojati Lao Kai,hla wkay,la'o ka'i,lao jie shi,laokkai,law kay,law kayy,lawa kayi,layw kay,raokai,Вилояти Лао Каи,Лао Кај,Лаокай,لائو کای,لاو كاي,لاو کائی,لاو کای,लाओ काई,লাও কাই,ਲਾਓ ਕਾਈ,หล่าวกาย,ላዋ ካይ,ラオカイ,老街市,라오까이
+1568142	Sầm Sơn	19.73333	105.9	Asia/Ho_Chi_Minh	Thanh Hóa Province	Sam Son,Сам Сон
+1571644	Ô Môn	10.10974	105.62318	Asia/Ho_Chi_Minh	Can Tho City	O Mon,Phong Phu,Phong Phú,О Мон
+13513037	Thành phố Sông Công	21.4772	105.84137	Asia/Ho_Chi_Minh	Thai Nguyen	Thanh pho Song Cong,Song Cong,Sông Công,Tankh Fo Song Kong,Танх Фо Сонг Конг
+1586989	Buôn Hồ	12.95226	108.2962	Asia/Ho_Chi_Minh	Dak Lak	Buon Ho,Ban Ho,Buon Kho,Buôn Hô,Буон Хо
+1585281	Chũ	21.37379	106.56649	Asia/Bangkok	Bac Ninh	Chu,Чу
+1587976	Bến Tre	10.24147	106.37585	Asia/Ho_Chi_Minh	Vinh Long	Ben Tre,Truc Giang,Trúc Giang,bena tare,bena tre,beni tire,bentore,bn trh,bn try,byn ٹry,Бен Тре,بن تره,بن تري,بین ٹری,बेन ट्रे,বেন ট্রে,ਬੇਨ ਤਰੇ,ቤን ትሬ,ベントレ
+1585317	Chơn Thành	11.42821	106.63536	Asia/Ho_Chi_Minh	Dong Nai	Chon Thanh,Ap Chon Thanh,Chon Tankh,Thanh Ghon,Чон Танх,Ấp Chơn Thành
+13546525	Bồ Đề	21.05618	105.86675	Asia/Bangkok	Hanoi	Bo GJe,Bo De,Bo Ze,Бо Зе
+8657105	Hòa Cường	16.04314	108.18209	Asia/Ho_Chi_Minh	Da Nang City	Hoa Cuong,Binh Thuan,Bình Thuận,Khoa Kuong,Хоа Куонг
+1562548	Vĩnh Yên	21.30891	105.60489	Asia/Bangkok	Phu Tho	Vinh Yen,Vieh Yen,Vin'jen,Yen,Виньйен
+1591440	Bắc Quang	22.48333	104.86667	Asia/Ho_Chi_Minh	Tuyen Quang	Bac Quang,Bac Kwang,Bac Quong,Bak Kang,Bak Kuang,Ban Kwang,Ban Quong,Tan Quang,Tân Quang,Бак Куанг
+1580142	Hưng Yên	20.64637	106.05112	Asia/Bangkok	Hưng Yên Province	Hung Yen,Hong-Yen,Khungjen,fun'ien,ham iyena,huga i'ana,hunga yena,hwng yn,hwnj yn,Хунгйен,هونج ين,هونگ ین,ہng yn,ہنگ ین,हुंग येन,হাং ইয়েন,ਹੁੰਗ ਇਆਨ,ሁniግ yeni,ሁንግ ዬን,フンイェン
+1579018	Kiến An	20.80528	106.62556	Asia/Bangkok	Hai Phong	Kien An,Киен Ан
+1584784	Cờ Đỏ	10.09377	105.42916	Asia/Ho_Chi_Minh	Can Tho City	Co GJo,Co Do,Ko Zo,Ко Зо
+1574155	Mỹ Hào	20.91667	106.08333	Asia/Bangkok	Hưng Yên Province	My Hao,Mij Khao,Мий Хао
+1570863	Phong Điền	16.58321	107.36438	Asia/Bangkok	Thừa Thiên Huế Province	Phong GJien,Fong Zien,Phong Dien,Фонг Зиен
+1569684	Pleiku	13.98333	108	Asia/Ho_Chi_Minh	Gia Lai	Gia Lai,PXU,Play Cu,Play Ku,Plei Cu,Plejku,Plây Cu,Plây Ku,Po-loi-ku,Pô-lòi-kú,Tinh Pleiku,Tỉnh Pleiku,blykw,bo lai gu shi,paleku,pel yku,ple'iku,plykw,ppeullaeikku,pureiku,Плеику,Плейку,بليكو,پلیکو,प्लेइकु,প্লেইকু,ਪਲੇਕੁ,เปล็ยกู,ፕleku,ፕሌኩ,プレイク,波來古市,쁠래이꾸
+1587759	Bình Thủy	10.07431	105.73974	Asia/Ho_Chi_Minh	Can Tho City	Binh Thuy,Binkh Tuj,Бинх Туй
+13562438	Hoàng Mai	19.26758	105.71594	Asia/Bangkok	Nghệ An Province	Hoang Mai,Khoang Mai,hoanmai,Хоанг Маи,ホアンマイ
+1581461	Gò Vấp	10.81667	106.68333	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Go Vap,Го Вап
+1565157	Thới Lai	10.06522	105.55863	Asia/Ho_Chi_Minh	Can Tho City	Thoi Lai,Toi Lai,Тои Лаи
+1574507	Móng Cái	21.52471	107.96619	Asia/Bangkok	Quảng Ninh	Mong Cai,Mon Cay,Mon Gay,Mongkaj,Monkai,Wangchieh,Монгкай
+1560037	Yên Vinh	18.66667	105.66667	Asia/Bangkok	Nghệ An Province	Yen Vinh,En Vinkh,Ен Винх
+1568737	Ba Đồn	17.75353	106.42355	Asia/Bangkok	Quang Tri	Ba GJon,Ba Don,Ba Zon,Quang Trach,Quảng Trach,Ба Зон
+1567681	Sơn La	21.3256	103.91882	Asia/Bangkok	Sơn La Province	Son La,SQH,Son La Chau,Son Lu,Son-La,Thanh Pho Son La,Thành Phố Sơn La,sana la,shan luo shi,sona la,soni la,sonra,swn la,Сон Ла,Сон-Ла,سون لا,सोन ला,সন লা,ਸੋਨ ਲਾ,ሶን ላ,ソンラ,山羅市
+1580830	Hòa Bình	20.81717	105.33759	Asia/Bangkok	Phu Tho	Hoa Binh,Hao Binh,Hoa Bin,Khoabin',Thanh Pho Hoa Binh,Thành Phố Hòa Bình,Хоабинь
+1563287	Tuyên Quang	21.82356	105.21424	Asia/Bangkok	Tuyen Quang	Tuyen Quang,Thanh Pho Tuyen Quang,Thành Phố Tuyên Quang,Tujen Kuang,Tuyen Kang,Tuyen Kwang,touienkuan,tu'ena ku'anga,tuyena koyam,tuyena kvanga,tuyeni kwaniግ,tuyin kwang,twyyn kwang,twyyn kwanj,Туйен Куанг,تويين كوانج,تویین کوانگ,تُویِن کوانگ,तुयेन क्वांग,তুয়েন কোয়াং,ਤੁਏਨ ਕੁਆਂਗ,ቱዬን ኳንግ,トゥイエンクアン
+9534547	Ngã Bảy	9.81371	105.82096	Asia/Ho_Chi_Minh	Can Tho City	Nga Bay,Nga Baj,Нга Бай
+1580400	Hồng Ngự	10.8	105.35	Asia/Ho_Chi_Minh	Dong Thap	Hong Ngu,Khong Ngu,Хонг Нгу
+1560349	Yên Bái	21.72288	104.9113	Asia/Bangkok	Lao Cai	Yen Bai,Jenbaj,Yen Bay,Йенбай
+1581052	Hà Tiên	10.3831	104.48753	Asia/Ho_Chi_Minh	An Giang	Ha Tien,Khat'en,hatien,Хатьен,ハティエン
+1570864	Phong Điền	9.99753	105.6673	Asia/Ho_Chi_Minh	Can Tho City	Phong GJien,Phong Dien
+9533392	Vĩnh Thạnh	10.22263	105.39841	Asia/Ho_Chi_Minh	Can Tho City	Vinh Thanh
+1581529	Gò Công	10.36667	106.66667	Asia/Ho_Chi_Minh	Dong Thap	Go Cong
+1572585	Nghĩa Đô	21.05	105.8	Asia/Bangkok	Hanoi	Nghia GJo,Nghia Do
+1580093	Hương Thủy	16.42184	107.63999	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	Huong Thuy,Hương Thũy
+8539621	Bình Minh	10.06821	105.82221	Asia/Ho_Chi_Minh	Vinh Long	Binh Minh,Cai Von,Cái Vồn
+1567723	Sông Cầu	13.4556	109.22348	Asia/Ho_Chi_Minh	Dak Lak	Song Cau,Bong Cau,Bông Cầu,Song Ka,Song Ko,Songkau
+13680018	Khương Đình	20.98366	105.81537	Asia/Bangkok	Hanoi	Khuong GJinh
+1569901	Phú Thọ	21.39963	105.22221	Asia/Bangkok	Phu Tho	Phu Tho,Pho Tho,Phu To,Thi Xa Phu Tho,Thị Xã Phú Thọ
+1591493	Bạch Mai	20.98333	105.83333	Asia/Bangkok	Hanoi	Bach Mai,Hanoi Bac Mai
+1567043	Tân Bình	10.8025	106.66	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Tan Binh
+1564956	Thượng Cát	21.09342	105.73188	Asia/Bangkok	Hanoi	Thuong Cat
+8656396	Sơn Trà	16.06068	108.23256	Asia/Ho_Chi_Minh	Da Nang City	Son Tra
+1562570	Vĩnh Tuy	21	105.88333	Asia/Bangkok	Hanoi	Vinh Tuy
+1586519	Cái Răng	10.0009	105.75095	Asia/Ho_Chi_Minh	Can Tho City	Cai Rang,Chau Thanh,Châu Thành
+13680014	Định Công	20.98389	105.82694	Asia/Bangkok	Hanoi	GJinh Cong
+8616016	Sóc Sơn	21.25782	105.84894	Asia/Bangkok	Hanoi	Soc Son
+1581834	Gia Nghĩa	12.00423	107.69074	Asia/Ho_Chi_Minh	Lam Dong	Gia Nghia,Nghia Duc,Nghiã Đức,Quang Duc,Zja Ngia,gi'a naghi'a,jiya naghiya,jiya nghiya,jiya niግya,jya nghya,jya nya,zanya,Зя Нгиа,جيا نغيا,جیا نغیا,جیا نیا,जिया न्घिया,জিয়া নঘিয়া,ਗਿਆ ਨਘਿਆ,ጂያ ንግያ,ザーニャー
+1583477	Dien Bien Phu	21.38602	103.02301	Asia/Bangkok	Điện Biên Province	D'enb'enfu,D'enbenfu,DIN,Dien Ben Fu,Dienbienfu,Dienbjenfu,Dijen Bijen Fu,GJien Bien Phu,Thien-pien-fu,Thièn-piên-fú,deiy n beiyn fu,di'ena bi'ena phu,dian bian fu,dienbienfu,dienbienpu,diyena biyena phu,diyeni biyeni ፉ,dyan byan fw,dyn byn fw,dyyn byyn fw,Ðiện Biên Phủ,Điện Biên Phủ,Диен Бен Фу,Диенбиенфу,Дијен Бијен Фу,Дьенбьенфу,Дьєнбєнфу,ديان بيان فو,دیئن بیئن فو,دیئن بیئن پھو,دین بین فو,डिएन बिएन फु,ডিয়েন বিয়েন ফু,ਡਿਏਨ ਬਿਏਨ ਫੁ,เดียนเบียนฟู,ດຽນບຽນຟູ,ድየን ብየን ፉ,ディエンビエンフー,奠邊府,디엔비엔푸
+13680015	Đông Ngạc	21.08063	105.77397	Asia/Bangkok	Hanoi	GJong Ngac
+1594436	An Hải	16.06667	108.23333	Asia/Ho_Chi_Minh	Da Nang City	An Hai
+1594402	An Khê	13.95	108.65	Asia/Ho_Chi_Minh	Gia Lai	An Khe,An Kahe,An Tuc,An Túc
+1592832	Lai Vung	10.25664	105.59329	Asia/Ho_Chi_Minh	Dong Thap	
+8340760	Cung Kiệm	21.18697	106.16076	Asia/Ho_Chi_Minh	Bac Ninh	Cung Kiem
+8656395	Cẩm Lệ	16.01771	108.20381	Asia/Ho_Chi_Minh	Da Nang City	Cam Le
+13535707	Yên Hòa	21.02185	105.79147	Asia/Bangkok	Hanoi	Yen Hoa
+13680016	Giảng Võ	21.03066	105.81252	Asia/Bangkok	Hanoi	Giang Vo
+1566126	Thanh Liệt	20.96667	105.81667	Asia/Bangkok	Hanoi	Thanh Liet
+1584661	Củ Chi	10.97333	106.49325	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Cu Chi,Ku-Chi,Ку-Чи
+1586185	Cao Bằng	22.66568	106.25786	Asia/Bangkok	Cao Bằng Province	Cao Bang,Cao Pang,Kao Bang,Kao banh,Kaobang,Thanh Pho Cao Bang,Thành Phố Cao Bằng,ka'o bainga,ka'o bam,ka'o banga,kaoban,kaoban shi,kaw bang,kaw banj,kawbang,kaʿo baniግ,Као Банг,Каобанг,كاو بانج,کاؤ بانگ,کاوبانگ,काओ बैंग,কাও বাং,ਕਾਓ ਬਾਂਗ,ካኦ ባንግ,カオバン,カオバン市
+1580092	Hương Trà	16.52539	107.4755	Asia/Bangkok	Thừa Thiên Huế Province	Huong Tra
+1574873	Thị Trấn Mạo Khê	21.05858	106.59255	Asia/Ho_Chi_Minh	Quảng Ninh	Thi Tran Mao Khe,Mao Khe,Mạo Khê
+13680019	Kiến Hưng	20.95833	105.78972	Asia/Bangkok	Hanoi	Kien Hung
+1585011	Cổ Đô	21.27964	105.36404	Asia/Bangkok	Hanoi	Co GJo,Co Do,Cổ Độ
+1585660	Châu Đốc	10.7	105.11667	Asia/Ho_Chi_Minh	An Giang	Chau GJoc,Angiang,Chau Doc,Chau Phu,Chau Phú,Chaudok,Cho Dok
+13546524	Linh Đàm	20.96441	105.83054	Asia/Bangkok	Hanoi	Linh GJam,Khu go thi Linh GJam,Khu đô thị Linh Đàm,Linh Dam
+9292220	Duyên Hải	9.63497	106.49237	Asia/Ho_Chi_Minh	Vinh Long	Duyen Hai
+8668557	Núi Thành	15.43194	108.65946	Asia/Ho_Chi_Minh	Da Nang City	Nui Thanh
+1572565	Nghĩa Lộ	21.6	104.51667	Asia/Ho_Chi_Minh	Lao Cai	Nghia Lo
+13680021	Phúc Lợi	21.04507	105.9294	Asia/Bangkok	Hanoi	Phuc Loi
+8628059	Thái Hòa	18.92031	104.97441	Asia/Ho_Chi_Minh	Nghệ An Province	Thai Hoa
+1569856	Từ Sơn	21.1	105.96667	Asia/Bangkok	Bac Ninh	Tu Son,Phu Tu Son,Phủ Từ Sơn,Treabong
+1563241	Thành Phố Uông Bí	21.03433	106.77049	Asia/Ho_Chi_Minh	Quảng Ninh	Thanh Pho Uong Bi,Uong Bi,Uông Bí
+1575703	Long Mỹ	9.68141	105.57226	Asia/Ho_Chi_Minh	Can Tho City	Long My
+13494190	Vinhomes Ocean Park	20.9948	105.9465	Asia/Bangkok	Hanoi	Ocean City,Ocean Park,Vinhomes Ocean City
+1584287	Dại Mỗ	20.98333	105.76667	Asia/Bangkok	Hanoi	Dai Mo
+13535606	Ngã Năm	9.56513	105.59897	Asia/Ho_Chi_Minh	Can Tho City	Nga Nam,enaga nama,naga nama,nga nam,nganamu,niga naም,nja nam,Нга Нам,نجا نام,نگا نام,नगा नाम,এনগা নাম,ਨਗਾ ਨਾਮ,ንጋ ናም,ンガナム
+1562176	Trảng Bom	10.95358	107.00589	Asia/Ho_Chi_Minh	Dong Nai	Trang Bom,Xa Trang Bom,Xã Trảng Bôm
+1585639	Châu Phong	10.71667	105.13333	Asia/Ho_Chi_Minh	An Giang	Chau Phong
+13680013	Dương Nội	20.97736	105.75383	Asia/Bangkok	Hanoi	Duong Noi
+9643221	Trần Văn Thời	9.07713	104.97914	Asia/Ho_Chi_Minh	Ca Mau	Tran Van Thoi
+13680017	Hoàng Liệt	20.96403	105.84055	Asia/Bangkok	Hanoi	Hoang Liet
+1581349	Hà Giang	22.82333	104.98357	Asia/Bangkok	Tuyen Quang	Ha Giang,Thanh Pho Ha Giang,Thành Phố Hà Giang,hazan shi,ハザン市
+1586288	Cần Giờ	10.41115	106.95474	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Can Gio,Can Thanh,Cần Thạnh
+1561907	Xóm Cái Nước	9.8	105.1	Asia/Ho_Chi_Minh	An Giang	Xom Cai Nuoc,Cai Nuoc
+1570819	Phong Thạnh	9.32361	105.34639	Asia/Ho_Chi_Minh	Ca Mau	Phong Thanh
+1587919	Bỉm Sơn	20.07806	105.86028	Asia/Ho_Chi_Minh	Thanh Hóa Province	Bim Son,Bien Son,Biên Sơn
+1566346	Thái Bình	20.45	106.34002	Asia/Bangkok	Hưng Yên Province	Thai Binh,Kua Loc,Taibinh,Thai Bin,Thanh Pho Thai Binh,Thành Phố Thái Bình
+7910088	Tân Uyên	11.08416	106.78834	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Tan Uyen,Uyen Hung,Uyên Hưng
+10182229	Cửa Nam	21.02115	105.85231	Asia/Bangkok	Hanoi	Cua Nam
+1576757	Thị Trấn Phước Bửu	10.53472	107.40202	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Thi Tran Phuoc Buu,Ap Phuoc Buu,Lang Phuoc Buu,Làng Phước Bửu,Phuoc Buu
+1582367	Đố Sơn	20.71361	106.78944	Asia/Ho_Chi_Minh	Hai Phong	GJo Son,Do Son
+1581364	Hà Đông	20.97136	105.77876	Asia/Bangkok	Hanoi	Ha GJong,Ha Dong
+1586295	Cần Đước	10.50966	106.60308	Asia/Ho_Chi_Minh	Tay Ninh	Can GJuoc,Can Duoc
+7304197	Mui Ne	10.93314	108.28327	Asia/Ho_Chi_Minh	Lam Dong	Mui-Ne,Mujne,Муи-Не,Муйне
+13494193	Vinhomes Smart City	21.0045	105.7404	Asia/Ho_Chi_Minh	Hanoi	Smart City
+13494194	Vinhomes Times City	20.9945	105.8677	Asia/Bangkok	Hanoi	Times City,Times City-Parkhill
+13680012	Yên Nghĩa	20.95414	105.73474	Asia/Bangkok	Hanoi	Yen Nghia
+1572696	Thị Trấn Ngải Giao	10.6471	107.24577	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Thi Tran Ngai Giao,Ngai Giao,Ngải Giao
+1570549	Phú Khương	11.28333	106.13333	Asia/Ho_Chi_Minh	Tay Ninh	Phu Khuong
+1572614	Nga Sơn	20.00722	105.97044	Asia/Bangkok	Thanh Hóa Province	Nga Son
+1584023	Thị Trấn Đầm Hà	21.35314	107.59722	Asia/Bangkok	Quảng Ninh	Thi Tran GJam Ha,Dam Ha,Thi Tran Dam Ha,Đầm Hà
+8616216	Tây Mỗ	21.00247	105.7457	Asia/Bangkok	Hanoi	Tay Mo
+1591538	Bắc Kạn	22.14701	105.83481	Asia/Bangkok	Thai Nguyen	Bac Kan,Bac Can,Bak Kan,Bắc Cạn
+8550302	Thị Trấn Sao Vàng	19.88862	105.46189	Asia/Bangkok	Thanh Hóa Province	Thi Tran Sao Vang
+1587406	Hoàn Lão	17.58436	106.53425	Asia/Bangkok	Quang Tri	Hoan Lao,Bo Trach,Bố Trạch
+8456741	Lai Châu	22.39644	103.45824	Asia/Bangkok	Lai Châu Province	Lai Chau,Laj Chau,Muang Lay,la'i ca'u,lay chaw,lay tshaw,layi caው,layy chaw,raichau,Лай Чау,لائی چاؤ,لاي تشاو,لای چاو,लाई चाउ,লাই চাউ,ਲਾਈ ਚਾਊ,ላይ ቻው,ライチャウ
+9534593	Ấp Một	9.84217	105.53602	Asia/Ho_Chi_Minh	Can Tho City	Ap Mot,Ap 1,Vi Thanh 1,Vi Thanh Mot,Vị Thanh 1,Vị Thanh Một,Ấp 1
+1575057	Mai Dịch	21.03333	105.78333	Asia/Bangkok	Hanoi	Mai Dich
+1583882	Đan Phượng	21.08917	105.6625	Asia/Bangkok	Hanoi	GJan Phuong,Dan Phuong,Phuong Tri
+13405688	Óc Eo	10.24212	105.155	Asia/Ho_Chi_Minh	An Giang	Oc Eo
+1566545	Tây Tựu	21.073	105.73	Asia/Bangkok	Hanoi	Tay Tuu
+8612792	Lương Bằng	20.74003	106.05998	Asia/Bangkok	Hưng Yên Province	Luong Bang
+13680022	Phú Thương	21.08734	105.80671	Asia/Bangkok	Hanoi	Phu Thuong
+1580160	Hưng Mỹ	8.9	104.98333	Asia/Ho_Chi_Minh	Ca Mau	Hung My
+1565164	Thới Bình	9.35584	105.09929	Asia/Ho_Chi_Minh	Ca Mau	Thoi Binh,Thot Binh
+1563683	Hồng Lĩnh	18.52861	105.70636	Asia/Bangkok	Hà Tĩnh Province	Hong Linh,Khon Lin',Khong Lin',Khonglin',Khonlin',hong ling shi she,honrin,Хон Линь,Хонг Линь,Хонглинь,Хонлинь,ہwng lynہ dlʿ,ہؤنگ لئنہ ضلع,ホンリン,鸿岭市社
+1561914	Cái Đôi Vàm	8.85707	104.81199	Asia/Ho_Chi_Minh	Ca Mau	Cai GJoi Vam,Cai Doi Vam,Xom Cai Doi Vam,Xóm Cái Đôi Vàm
+12808881	Ô Chợ Dừa	21.02146	105.82464	Asia/Ho_Chi_Minh	Hanoi	O Cho Dua
+1568759	Quán Hàu	17.40438	106.64072	Asia/Bangkok	Quang Tri	Quan Hau,Quang Ninh,Quảng Ninh
+9081358	Dương Minh Châu	11.38414	106.23078	Asia/Ho_Chi_Minh	Tay Ninh	Duong Minh Chau
+1562278	Xã Long Hải	10.38706	107.23884	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Xa Long Hai,Ap Long Hai,Long Hai
+8701253	A Yun Pa	13.40025	108.43503	Asia/Ho_Chi_Minh	Gia Lai	Ayun Pa,Cheo Reo,Hau Bon,Hậu Bổn,Phu Bon,Phú Bổn,ayunpa,アユンパ
+1593041	Ấp Long Thạnh	10.76067	105.27428	Asia/Ho_Chi_Minh	An Giang	Ap Long Thanh,Long Thanh,Long Thạnh
+1568616	Đông Phú	15.67356	108.2201	Asia/Ho_Chi_Minh	Da Nang City	GJong Phu,Dong Phu,Que Son,Quế Sơn
+1581225	Hàm Ninh	10.18058	104.04769	Asia/Ho_Chi_Minh	An Giang	Ham Ninh
+1577859	Thị Trấn Lam Sơn	19.9047	105.40562	Asia/Ho_Chi_Minh	Thanh Hóa Province	Thi Tran Lam Son,Lam Son,Lam Sơn
+1570880	Thị Trấn Phố Lu	22.31918	104.18719	Asia/Ho_Chi_Minh	Lao Cai	Thi Tran Pho Lu,Pho Lu,Phu-Lu,Phố Lu
+1580541	Hoi An	15.87944	108.335	Asia/Ho_Chi_Minh	Da Nang City	Cidade Antiga de Hoi An,Faifo,Faifoh,Faifoo,Feifu,Hojanas,Hôi An,Hội An,Khoj An,Khoj An',Khojan,ho'i ena pracina sahara,hoi-ani,hoian,hui an,hui an shi,hwy an,hx yxan,Хой Ань,Хойан,Хоян,Хој Ан,הוי אן,هوي أن,ہؤئی آن,होइ एन प्राचीन सहर,ฮอยอัน,ჰოი-ანი,ホイアン,會安,會安市,호이안
+1561210	Xóm Mỹ Xuân	10.61667	107.06667	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Xom My Xuan,My Xuan
+10126715	Gành Hào	9.02827	105.42116	Asia/Ho_Chi_Minh	Ca Mau	Ganh Hao
+12808882	Láng Thượng	21.02374	105.8036	Asia/Ho_Chi_Minh	Hanoi	Lang Thuong
+1584725	Cô Tô	10.35	105.01667	Asia/Ho_Chi_Minh	An Giang	Co To
+1573570	Năm Căn	8.75899	104.99285	Asia/Ho_Chi_Minh	Ca Mau	Nam Can,Nam Ca,Năm Că
+1586384	Cam Lộ	16.80797	106.99405	Asia/Bangkok	Quang Tri	Cam Lo,Thon Cam Lo,Thôn Cam Lộ
+8616067	Trâu Quỳ	21.01951	105.93694	Asia/Bangkok	Hanoi	Trau Quy
+1586052	Cát Bà	20.72779	107.04819	Asia/Ho_Chi_Minh	Hai Phong	Cat Ba,Apowan,Cac Ba,Kat Ba,Pho Cac Ba,Pho Cat Ba,Кат Ба
+1563490	Tu Bông	12.76667	109.3	Asia/Ho_Chi_Minh	Khanh Hoa	Tu Bong
+1594188	An Trạch	9.06861	105.39583	Asia/Ho_Chi_Minh	Ca Mau	An Trach
+1579019	Kiến An	10.56667	105.36667	Asia/Ho_Chi_Minh	An Giang	Kien An
+1583503	Dịch Vọng	21.03333	105.8	Asia/Bangkok	Hanoi	Dich Vong
+1575655	Long Thành	10.78909	106.95029	Asia/Ho_Chi_Minh	Dong Nai	Long Thanh,LTH
+8616055	Cầu Diễn	21.03929	105.76659	Asia/Bangkok	Hanoi	Cau Dien
+8725037	Quảng Phú	12.81965	108.07738	Asia/Ho_Chi_Minh	Dak Lak	Quang Phu
+8336885	Núi Sập	10.26478	105.26676	Asia/Ho_Chi_Minh	An Giang	Nui Sap
+1579635	Khánh Hòa	10.68333	105.16667	Asia/Ho_Chi_Minh	An Giang	Khanh Hoa
+9000266	Phú Quý	10.5166	108.93292	Asia/Ho_Chi_Minh	Lam Dong	Phu Quy
+1570243	Phước An	12.71298	108.30148	Asia/Ho_Chi_Minh	Dak Lak	Phuoc An
+1560551	Xuân Mai	20.9	105.58333	Asia/Ho_Chi_Minh	Hanoi	Xuan Mai
+12382295	Quang Minh	21.18884	105.77269	Asia/Ho_Chi_Minh	Hanoi	
+13494192	Ecopark	20.9621	105.9318	Asia/Ho_Chi_Minh	Hưng Yên Province	Ecopark Township
+1578904	Kim Liên	18.88333	105.31667	Asia/Ho_Chi_Minh	Nghệ An Province	Kim Lien
+1562538	Vị Thanh	9.78449	105.47012	Asia/Ho_Chi_Minh	Can Tho City	Vi Thanh,Duc Long,Vi Tanh,Vi Tkhan',bhi thana,fy than,vi tani,vi thana,vui・tan,wy tan,wy tھan,Đức Long,Вi Тхань,Ви Тхань,في ثان,وی تان,وی تھان,वी थान,ভি থান,ਵੀ ਥਾਨ,ቪ ታን,ヴィ・タン
+1573844	Thị Trấn Na Dương	21.7025	106.95552	Asia/Ho_Chi_Minh	Lạng Sơn Province	Thi Tran Na Duong,Na Dzuong,Nà Dzương
+8549745	Thị Trấn Vân Du	20.15186	105.73097	Asia/Bangkok	Thanh Hóa Province	Thi Tran Van Du
+1574109	Mỹ Lại	15.18764	108.88904	Asia/Ho_Chi_Minh	Quang Ngai	My Lai,Binh Tuong Tay,Binhtay,My Khe Tay,Somlang,Thuan An,Thuận An,Tucong,Xomlang
+1574113	Mỹ Khê	15.15	108.9	Asia/Ho_Chi_Minh	Quang Ngai	My Khe,Tu Cung
+1560121	Yên Phụ	21.03333	105.83333	Asia/Bangkok	Hanoi	Yen Phu,Yen Phu Phuong
+1567523	Nha Bích	11.49117	106.69074	Asia/Ho_Chi_Minh	Dong Nai	Nha Bich,Sroc Nha Bich,Sroc Nha Binh,Srok Nha Bich,Srok Nhá Bích
+1586798	Buôn Trấp	12.48478	108.02982	Asia/Ho_Chi_Minh	Dak Lak	Buon Trap,Ban Trap,Buôn Trăp
+12261368	thị xã Quảng Trị	16.75083	107.18278	Asia/Ho_Chi_Minh	Quang Tri	thi xa Quang Tri,Quang Tri,Quảng Trị
+1567167	Tam Giang	8.8	105.18333	Asia/Ho_Chi_Minh	Ca Mau	
+11496088	Kiên Hải	9.97274	104.8475	Asia/Ho_Chi_Minh	An Giang	Kien Hai,GJac khu Kien Hai,Đặc khu Kiên Hải
+1564075	Tràm Chim	10.67001	105.56469	Asia/Ho_Chi_Minh	Dong Thap	Tram Chim
+1585531	Chiềng Cơi	21.3	103.9	Asia/Bangkok	Sơn La Province	Chieng Coi
+1593289	Ấp Hô Phòng	9.22583	105.41861	Asia/Ho_Chi_Minh	Ca Mau	Ap Ho Phong,Ho Phong,Hô Phòng
+8673396	Lý Sơn	15.37198	109.11891	Asia/Ho_Chi_Minh	Quang Ngai	Ly Son
+1564589	Thị Trấn Tiên Yên	21.33133	107.40533	Asia/Ho_Chi_Minh	Quảng Ninh	Thi Tran Tien Yen,Tienan,Tien Yen,Tien Yer,Tiên Yên,T”ienan
+1592500	Ấp Phước Tĩnh	10.4	107.18333	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Ap Phuoc Tinh,Phuoc Tinh
+1583475	Diễn Thành	18.97652	105.60034	Asia/Bangkok	Nghệ An Province	Dien Thanh,Dien Chau,Diễn Châu,Phu Dien,Phu Dien Chau
+13680020	Lĩnh Nam	20.97966	105.89044	Asia/Bangkok	Hanoi	Linh Nam
+8724987	Ea Drăng	13.2045	108.21029	Asia/Ho_Chi_Minh	Dak Lak	Ea Drang
+1575963	Liễu Giai	21.03333	105.81667	Asia/Bangkok	Hanoi	Lieu Giai
+1574257	Mường Lay	22	103.13333	Asia/Ho_Chi_Minh	Điện Biên Province	Muong Lay
+1571725	Thị Trấn Nước Hai	22.73738	106.15216	Asia/Ho_Chi_Minh	Cao Bằng Province	Thi Tran Nuoc Hai,Hoa An,Nouc Hai,Nuoc Hai,Nước Hai
+1583752	Thị Trấn Đất Đỏ	10.49093	107.27014	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Thi Tran GJat GJo,Phuoc Tho,Thi Tran Dat Do,Xa Phuoc Tho,Xã Phước Thọ
+1565969	Thị Trấn Thất Khê	22.25525	106.47359	Asia/Ho_Chi_Minh	Lạng Sơn Province	Thi Tran That Khe,That Ke,That Khe,Thất Khê
+13494195	Vinhomes Royal City	21.0028	105.8151	Asia/Ho_Chi_Minh	Hanoi	Royal City
+8637813	Nghèn	18.45119	105.77969	Asia/Bangkok	Hà Tĩnh Province	Nghen,Dai Loc,GJai Loc,dairokku,gen,Đại Lộc,ゲン,ダイロック
+1580730	Hoang Cau	21.01667	105.83333	Asia/Bangkok	Hanoi	Hoàng Cầu,Thanh Nhan
+1562279	Long Diền	10.48333	107.21667	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Long Dien,Xa Long Dien,Xã Long Diền
+1563704	Thị Trấn Trùng Khánh	22.83514	106.52496	Asia/Ho_Chi_Minh	Cao Bằng Province	Thi Tran Trung Khanh,Trung Khanh,Trung Khanh Phu,Trùng Khánh,Trùng Khánh Phủ
+1570909	Thị Trấn Ba Chẽ	21.27158	107.28358	Asia/Bangkok	Quảng Ninh	Thi Tran Ba Che,Pho Ba Che,Phố Ba Chè
+1572249	Nhà Bè	10.69672	106.74032	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Nha Be,Lazaret,Nha Bè
+1587985	Bến Thủy	18.65	105.7	Asia/Bangkok	Nghệ An Province	Ben Thuy,Benhuy
+1563663	Trung Phụng	21	105.83333	Asia/Bangkok	Hanoi	Trung Phung,Trung-Phuong
+8628018	Bản Na Hỷ	19.56361	104.53459	Asia/Ho_Chi_Minh	Nghệ An Province	Ban Na Hy,Na Hy,Na Hỷ
+1584955	Cổ Lóa	21.11667	105.86667	Asia/Ho_Chi_Minh	Hanoi	Co Loa
+1584301	Đại Lộc	15.88214	108.12092	Asia/Ho_Chi_Minh	Da Nang City	GJai Loc,Ai Nghia,Dai Loc,Ái Nghĩa
+1590225	Ít Ong	21.5175	104.02701	Asia/Bangkok	Sơn La Province	It Ong,Ban Hit Ong,Ban It Ong,Bản It Ong
+8473997	Thị Trấn Việt Quang	22.41509	104.80682	Asia/Bangkok	Tuyen Quang	Thi Tran Viet Quang,Viet Quang,Việt Quang
+8991407	Đinh Văn	11.78624	108.24282	Asia/Ho_Chi_Minh	Lam Dong	GJinh Van,Din' Van,Dinh Van,Динь Ван
+1587026	Ea Pốc	12.77795	108.07114	Asia/Ho_Chi_Minh	Dak Lak	Ea Poc,Buon Ea Poc,Buon Poch,Buôn Ea Pôc
+1570643	Phú Đô	21.01667	105.76667	Asia/Bangkok	Hanoi	Phu GJo,Phu Do,lang Phu GJo,làng Phú Đô
+8993961	Khánh Hải	11.59105	109.04052	Asia/Ho_Chi_Minh	Khanh Hoa	Khanh Hai
+1570209	Phước Hòa	12.1	107.11667	Asia/Ho_Chi_Minh	Dong Nai	Phuoc Hoa,Bu Gia Map,Bu Ya Map,Bu Ya Mập,Bu-Jamap,Bù Gia Mập,Diamap,Djamap,Don Djamap,Poste de Djamap
+8551473	Bo	20.67264	105.53625	Asia/Bangkok	Phu Tho	
+1593889	Ấp Bình Châu	10.55	107.55	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Ap Binh Chau,Binh Chau
+8746448	Ea T’ling	12.58904	107.89578	Asia/Ho_Chi_Minh	Lam Dong	Ea T'ling
+1591236	Bà Nà	15.98333	107.98333	Asia/Ho_Chi_Minh	Da Nang City	Ba Na
+1566029	Phú Lộc	9.42838	105.74111	Asia/Ho_Chi_Minh	Can Tho City	Phu Loc,Huyen Thanh Tri,Huyện Thạnh Trị,Thanh Tr,Thạnh Tr
+1569973	Dương Đông	10.21716	103.95929	Asia/Ho_Chi_Minh	An Giang	Duong GJong,Duong Dong,Duong-Dong,Dương Dông,Xom Duong Dong,Дуонг-Донг
+1580349	Bình Long	11.64711	106.60586	Asia/Ho_Chi_Minh	Dong Nai	Binh Long,An Loc,An Lôc,Hon Quan,Hớn Quản
+1568530	Quỳnh Lôi	20.98333	105.86667	Asia/Bangkok	Hanoi	Quynh Loi,Quinh Loi
+1580914	Hiệp Đức	15.58224	108.11422	Asia/Ho_Chi_Minh	Da Nang City	Hiep GJuc,Dong An,Doug An,Hiep Duc,Tan An,Tân An
+1560040	Yên Viên	21.08333	105.91667	Asia/Bangkok	Hanoi	Yen Vien
+1592676	Ông Yến	9.483	105.34588	Asia/Ho_Chi_Minh	Ca Mau	Ong Yen,Ap Ong Yen,Ninh Thanh Loi,Ấp Ông Yến
+1572898	Thị Trấn Na Sầm	22.05639	106.6151	Asia/Ho_Chi_Minh	Lạng Sơn Province	Thi Tran Na Sam,Na Cha,Na Cham,Na Sam,Na Sầm
+1565140	Thổ Tăng	21.25532	105.48938	Asia/Bangkok	Phu Tho	Tho Tang
+1579363	Khe Sanh	16.62825	106.73884	Asia/Bangkok	Quang Tri	Huong Hoa
+8425634	Mường Chà	21.76172	103.09783	Asia/Ho_Chi_Minh	Điện Biên Province	Muong Cha,Thi Tran Muong Cha,Thị Trấn Mường Chà
+1564780	Thụy Phương	21.08333	105.78333	Asia/Bangkok	Hanoi	Thuy Phuong
+1566411	Thạch Hà	18.36788	105.86122	Asia/Bangkok	Hà Tĩnh Province	Thach Ha
+1572458	Ngọc Hồi	20.92189	105.85198	Asia/Bangkok	Hanoi	Ngoc Hoi
+1587826	Thị Trấn Bình Liêu	21.52365	107.39811	Asia/Bangkok	Quảng Ninh	Thi Tran Binh Lieu,Binh Lieu,Bình Liêu
+1568506	Rạch Gốc	8.61187	105.00507	Asia/Ho_Chi_Minh	Ca Mau	Rach Goc,Xom Rach Goc,Xóm Rạch Gốc
+1594005	Ba Chúc	10.49427	104.9072	Asia/Ho_Chi_Minh	An Giang	Ba Chuc,Ap Ba Chuc,Ấp Ba Chúc
+8555963	Côn Đảo	8.70287	106.64892	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Con GJao
+1941661	Thị Trấn Ba Hàng	21.41546	105.8732	Asia/Bangkok	Thai Nguyen	Thi Tran Ba Hang,Ba Hang,Ba Hàng
+1580262	Hồ Xá	17.06836	107.0052	Asia/Bangkok	Quang Tri	Ho Xa,Vinh Linh,Vĩnh Linh
+1566570	Tây Đằng	21.19809	105.42217	Asia/Bangkok	Hanoi	Tay GJang,Huyen Ba Vi,Huyện Ba Vì,Tay Dang,Tây Dắng,Tây Dằng
+1576304	Lao Bảo	16.61406	106.60065	Asia/Ho_Chi_Minh	Quang Tri	Lao Bao
+1586316	Cẩm Xuyên	18.25029	106.00132	Asia/Bangkok	Hà Tĩnh Province	Cam Xuyen
+1587048	Ea Na	12.54289	107.98978	Asia/Ho_Chi_Minh	Dak Lak	Buon Ea Ana,Buon Ea Na,Buôn Ea Ana,Ea Ana
+1585327	Chợ Mới	10.55123	105.40441	Asia/Ho_Chi_Minh	An Giang	Cho Moi
+8725054	Ea Kar	12.80816	108.44901	Asia/Ho_Chi_Minh	Dak Lak	
+1572251	Nhà Bàng	10.61772	105.00343	Asia/Ho_Chi_Minh	An Giang	Nha Bang,Nh Bang,Nh Bàng,Nha Ban
+1560344	Thị Trấn Yên Bình	21.72585	104.96346	Asia/Ho_Chi_Minh	Lao Cai	Thi Tran Yen Binh,Yen Binh,Yên Bình
+1590428	Ea Hiao	13.2073	108.31644	Asia/Ho_Chi_Minh	Dak Lak	Ban Hiao,Buon Hiao,Buôn Hiao
+1592626	Ấp Phú Hòa	10.9	105.13333	Asia/Ho_Chi_Minh	An Giang	Ap Phu Hoa,Phu Hoa,Phu Huu,Phú Hòa
+1563875	Triều Khúc	20.98059	105.80228	Asia/Bangkok	Hanoi	Trieu Khuc
+1569857	Phú Túc	13.19682	108.69043	Asia/Ho_Chi_Minh	Gia Lai	Phu Tuc,Ban Ba M'La,Ban Ba M’La
+8421418	Suối Nghệ	10.59194	107.21619	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Suoi Nghe
+1584601	Cửa Lô	18.81667	105.71667	Asia/Ho_Chi_Minh	Nghệ An Province	Cua Lo,Cau Lo
+1560830	Trại Khoai	21.13174	105.34479	Asia/Ho_Chi_Minh	Hanoi	Trai Khoai,Xom Trai Khoai,Xom Trai Khoang,Xóm Trại Khoai
+1579752	Kép	21.4	106.26667	Asia/Ho_Chi_Minh	Bac Ninh	Kep
+1582175	Đức Thọ	18.53957	105.58302	Asia/Bangkok	Hà Tĩnh Province	GJuc Tho,Duc Tho,Đưc Thọ
+1574250	Mường Nhé	22.19236	102.4579	Asia/Bangkok	Điện Biên Province	Muong Nhe,Muong Nhie,Mường Nhié
+1587027	Ea Pô	12.7	107.88333	Asia/Ho_Chi_Minh	Lam Dong	Ea Po,Buon Ea Po,Buôn Ea Po
+8200721	Xuân Trùng	21.05751	105.28383	Asia/Ho_Chi_Minh	Phu Tho	Xuan Trung
+8551433	Hàng Trạm	20.39472	105.6224	Asia/Bangkok	Phu Tho	Hang Tram
+1570310	Phụng Nghia	20.95	105.71667	Asia/Bangkok	Hanoi	Phung Nghia,Phuong Nghia,Phương Nghia
+8260314	Ea H'Leo	13.19925	108.19387	Asia/Ho_Chi_Minh	Dak Lak	
+8538202	Thị Trấn Na Hang	22.34917	105.38241	Asia/Bangkok	Tuyen Quang	Thi Tran Na Hang,Na Hang
+8656249	Lăng Cô	16.23866	108.08041	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	Lang Co
+12489739	Đại Nghĩa	15.87901	108.08903	Asia/Ho_Chi_Minh	Da Nang City	GJai Nghia
+1580123	Hương Khê	18.17669	105.70019	Asia/Bangkok	Hà Tĩnh Province	Huong Khe,Thuong Thach
+1592307	An Hòa	10.29693	105.74435	Asia/Ho_Chi_Minh	Dong Thap	An Hoa
+1571825	Đại Quang	15.86667	108.05	Asia/Ho_Chi_Minh	Da Nang City	GJai Quang,Dai Phuoc An,Nong Lam,Nông Lâm
+1570178	Đại Đồng	15.87439	108.02133	Asia/Ho_Chi_Minh	Da Nang City	GJai GJong,An Dinh,Phuoc Loc,Phước Lôc,Phước Lộc
+1568043	Sa Pa	22.34023	103.84415	Asia/Bangkok	Lao Cai	Chapa,Sapa,Сапа
+1575864	Lộc Ninh	11.84476	106.59073	Asia/Ho_Chi_Minh	Dong Nai	Loc Ninh,Loc Nin',Loc Nin’,Lok Nin
+1566078	Thạnh Phú	9.94827	106.51629	Asia/Ho_Chi_Minh	Vinh Long	Thanh Phu,Huong Thanh Phu,Hương Thạnh Phú,Phu,Phú
+1560038	Khánh Vĩnh Yên	18.46312	105.7131	Asia/Ho_Chi_Minh	Hà Tĩnh Province	Khanh Vinh Yen,Khan Vin Jen,Khan Vin' En,Yen Vin,Yen Vinh,Yên Vĩnh,an yong en,goyong-yasu,hkaannbeeyaann,khan h win h yen,khanh fynh yn,qing yong an,Хан Вин Йен,Хан Винь Ен,Хан Вінь Єн,خانه فينه ين,คานห์ วินห์ เยน,ຄານ​ວນ​ວຽນ,ຄານ​ວິນ​ວຽນ,ཁན་ཝན་ཡན།,ཁན་ཝིན་ཡེན།,ခန်းဗီးယန်း,ខាន វញ យេន,ខាន់ វិញ យ៉េន,安永恩,庆永安,慶永安,고용야수
+1560781	Nguyễn Du	21.01667	105.85	Asia/Bangkok	Hanoi	Nguyen Du
+1593890	Ấp Bình Chánh	10.55329	105.25808	Asia/Ho_Chi_Minh	An Giang	Ap Binh Chanh,Ap Bin Chanh,Binh Chanh,Bình Chánh
+11790693	Tra Que Vegetable Village	15.90223	108.33884	Asia/Ho_Chi_Minh	Da Nang City	
+8340720	Lim	21.14388	106.02018	Asia/Bangkok	Bac Ninh	
+1560452	Xuyên Mộc	10.56667	107.41667	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Xuyen Moc
+1562346	Xã Bình Giả	10.65	107.26667	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Xa Binh Gia,Binh Gia
+1574263	Thị Trấn Mường Khương	22.76141	104.12156	Asia/Bangkok	Lao Cai	Thi Tran Muong Khuong,Muong Khuong,Mường Khương
+1562456	Vụ Bản	20.4642	105.44348	Asia/Bangkok	Phu Tho	Vu Ban,Vi Ban,Vi Bản
+1575896	Lộc Bình	21.75873	106.92335	Asia/Bangkok	Lạng Sơn Province	Loc Binh,Loc Rinh,Lok-binh
+1561127	Ông Do	8.82432	105.00874	Asia/Ho_Chi_Minh	Ca Mau	Ong Do,Hang Vinh,Xom Ong Do,Xóm Ông Đồ
+1591661	Ấp Xuân Sơn	10.65	107.35	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Ap Xuan Son,Xuan Son
+1582863	Thị Trấn Đông Khê	22.42939	106.43194	Asia/Bangkok	Cao Bằng Province	Thi Tran GJong Khe,Dong Khe,Ðông Khê
+8553308	Thị Trấn Bình Minh	19.99096	106.06268	Asia/Bangkok	Ninh Binh	Thi Tran Binh Minh
+9289561	Sa Rài	10.87016	105.46583	Asia/Ho_Chi_Minh	Dong Thap	Sa Rai
+8615817	Liên Quan	21.05723	105.57919	Asia/Bangkok	Hanoi	Lien Quan
+1592218	Ấp Tân Mỹ	10.61667	105.51667	Asia/Ho_Chi_Minh	Dong Thap	Ap Tan My
+1582998	Thị Trấn Đồng Đăng	21.9511	106.69767	Asia/Ho_Chi_Minh	Lạng Sơn Province	Thi Tran GJong GJang,Don Dang,Dong Dang,Đông Đăng
+13512656	Kim Song Trường	18.46343	105.68731	Asia/Ho_Chi_Minh	Hà Tĩnh Province	Kim Song Truong
+1592214	Ấp Tân Ngãi	10.23333	106.28333	Asia/Ho_Chi_Minh	Vinh Long	Ap Tan Ngai,Thanh Ngai,Thanh Ngãi
+1588242	Thị Trấn Phố Ràng	22.23429	104.47643	Asia/Ho_Chi_Minh	Lao Cai	Thi Tran Pho Rang,Bao Yen,Bảo Yên,Lang Pho Rang,Làng Pho Rang
+1564928	Vượng Lộc	18.4806	105.73372	Asia/Bangkok	Hà Tĩnh Province	Vuong Loc
+8309330	Thị Trấn Tân Yên	22.0655	105.0345	Asia/Bangkok	Tuyen Quang	Thi Tran Tan Yen,Tan Yen,Tân Yên
+1563559	Trường Sơn	18.38333	105.73333	Asia/Ho_Chi_Minh	Hà Tĩnh Province	Truong Son
+9643200	U Minh	9.41286	104.97353	Asia/Ho_Chi_Minh	Ca Mau	
+8522260	Thị Trấn Cao Lộc	21.8665	106.76833	Asia/Bangkok	Lạng Sơn Province	Thi Tran Cao Loc
+1563509	Tuần Giáo	21.58333	103.41667	Asia/Ho_Chi_Minh	Điện Biên Province	Tuan Giao
+1570901	Phố Châu	18.51335	105.42411	Asia/Bangkok	Hà Tĩnh Province	Pho Chau,Cho Pho
+1572221	Nhã Nam	21.45	106.1	Asia/Ho_Chi_Minh	Bac Ninh	Nha Nam,Nha-Nham
+1570762	Đại Cường	15.85	108.08333	Asia/Ho_Chi_Minh	Da Nang City	GJai Cuong,Phu Binh,Phu Thuan,Phú Bình
+13589199	Tùng Lộc	18.45761	105.81484	Asia/Bangkok	Hà Tĩnh Province	Tung Loc
+13494162	Đường Lâm	21.1533	105.4712	Asia/Bangkok	Hanoi	GJuong Lam
+1572628	Vân Tùng	22.43082	105.99687	Asia/Bangkok	Thai Nguyen	Van Tung,Ngan Son,Ngân Sơn
+1594437	An Hà	15.58333	108.48333	Asia/Ho_Chi_Minh	Da Nang City	An Ha
+1560166	Thị Trấn Yên Minh	23.11792	105.14159	Asia/Bangkok	Tuyen Quang	Thi Tran Yen Minh,Yen Minh,Yên Minh
+8337787	Tân Ninh	10.33353	106.4449	Asia/Ho_Chi_Minh	Dong Thap	Tan Ninh
+10275082	Thuần Thiện	18.47422	105.78691	Asia/Bangkok	Hà Tĩnh Province	Thuan Thien,Truong Tien,Trường Tiến
+1582467	Thị Trấn Đồng Văn	23.27841	105.36291	Asia/Bangkok	Tuyen Quang	Thi Tran GJong Van,Dong Van,Dong Vang,Dồng Văn
+1570686	Phúc Sơn	18.96667	105.05	Asia/Ho_Chi_Minh	Nghệ An Province	Phuc Son
+1580001	Ich Hau	18.45	105.85	Asia/Bangkok	Hà Tĩnh Province	
+1562578	Tú Trưng	21.19889	105.53278	Asia/Bangkok	Phu Tho	Tu Trung,Vinh Trung,Vĩnh Trưng
+1586781	Buôn Tur	12.5	108.01667	Asia/Ho_Chi_Minh	Dak Lak	Buon Tur,Bad Tld,Ban Tla,Ban Tlo,Ban Tour,Ban Tur,Buon Tie,Tram de Buon Tur
+8724967	Ea Súp	13.06616	107.88546	Asia/Ho_Chi_Minh	Dak Lak	Ea Sup
+13589200	Xuân Lộc	18.41897	105.75842	Asia/Bangkok	Hà Tĩnh Province	Xuan Loc
+8201690	Phong Châu	21.23931	105.43247	Asia/Ho_Chi_Minh	Hanoi	Phong Chau
+8522285	Chi Lăng	21.57356	106.50258	Asia/Bangkok	Lạng Sơn Province	Chi Lang,Thi Tran Chi Lang,Thị Trấn Chi Lăng
+8551451	Thị Trấn Thanh Hà	20.59451	105.67929	Asia/Bangkok	Phu Tho	Thi Tran Thanh Ha
+13589190	Mỹ Lộc	18.36531	105.75327	Asia/Bangkok	Hà Tĩnh Province	My Loc
+1581673	Gio Linh	16.9248	107.08438	Asia/Bangkok	Quang Tri	Gio Lin
+8541991	Bát Xát	22.54311	103.88989	Asia/Bangkok	Lao Cai	Bat Xat,Thi Tran Bat Xat,Thị Trấn Bát Xát
+8675985	Măng Đen	14.60064	108.29088	Asia/Ho_Chi_Minh	Quang Ngai	Mang GJen
+1574706	Thị Trấn Mèo Vạc	23.16411	105.40993	Asia/Ho_Chi_Minh	Tuyen Quang	Thi Tran Meo Vac,Meo Vac,Mieu Vac,Mieu Yac,Mèo Vạc
+1584807	Côn Sơn	8.68641	106.60824	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Con Son,Con GJao,Con Son City,Côn Đảo,Kon-Shon,Phu Hai City,Poulo Condore,Pulo Condore,Thi-xa Con-son,Thị-xã Côn-sơn,VCS,Кон-Шон
+8596063	Cô Tô	20.97268	107.76578	Asia/Bangkok	Quảng Ninh	Co To
+1587254	Bùi Xá	18.38983	105.82503	Asia/Ho_Chi_Minh	Hà Tĩnh Province	Bui Xa
+1591468	Bắc Lũng	21.26667	106.38333	Asia/Ho_Chi_Minh	Bac Ninh	Bac Lung
+1579615	Thị Trấn Khánh Yên	22.08935	104.25149	Asia/Ho_Chi_Minh	Lao Cai	Thi Tran Khanh Yen,Khanh Yen,Khanh Yen Thuong,Khánh Yên Thượng,Muong Xac,Mương Xác
+1572274	Thị Trấn Nguyên Bình	22.64995	105.95985	Asia/Bangkok	Cao Bằng Province	Thi Tran Nguyen Binh,Nguyen Binh,Nguyên Bình
+1586517	Thị Trấn Cái Rồng	21.07124	107.42074	Asia/Bangkok	Quảng Ninh	Thi Tran Cai Rong,Cai Rong,Cái Rồng
+13589194	Thiên Lộc	18.50421	105.76884	Asia/Bangkok	Hà Tĩnh Province	Thien Loc
+1564070	Trà My	15.33965	108.22065	Asia/Ho_Chi_Minh	Da Nang City	Tra My,Hau Duc,Hậu Đúc,Tien Tra,Tiên Trà,Tra Mi,Trà Mi
+13526660	Na Lay	22.03509	103.15347	Asia/Ho_Chi_Minh	Điện Biên Province	
+1587950	Bích Chu	21.20725	105.4755	Asia/Bangkok	Phu Tho	Bich Chu,Bich Chau,Bích Châu
+8554483	Gôi	20.33335	106.07826	Asia/Bangkok	Ninh Binh	Goi
+1589412	Nà Tấu	21.50635	103.1178	Asia/Ho_Chi_Minh	Điện Biên Province	Na Tau,Ban Natau,Bản Natau
+13607800	Thanh Nguyên	20.41498	105.92587	Asia/Bangkok	Ninh Binh	Thanh Nguyen,Nguyen,Nguyên
+13589193	Sơn Lộc	18.37189	105.77953	Asia/Bangkok	Hà Tĩnh Province	Son Loc
+1586112	Cao Thượng	21.38707	106.12931	Asia/Bangkok	Bac Ninh	Cao Thuong
+13513035	Si Pa Phìn	21.80147	102.96263	Asia/Ho_Chi_Minh	Điện Biên Province	Si Pa Phin
+13589191	Quang Lộc	18.40362	105.76944	Asia/Bangkok	Hà Tĩnh Province	Quang Loc
+13526847	Đồng Lộc	18.37606	105.71747	Asia/Ho_Chi_Minh	Hà Tĩnh Province	GJong Loc,Dong Loc
+8609151	Vĩnh Tường	21.2165	105.51249	Asia/Bangkok	Phu Tho	Vinh Tuong
+1566863	Đại Tân	15.83333	108.05	Asia/Ho_Chi_Minh	Da Nang City	GJai Tan
+1564528	Thị Trấn Tĩnh Túc	22.65355	105.88491	Asia/Bangkok	Cao Bằng Province	Thi Tran Tinh Tuc,Thien Toc,Tin Tuc,Tinh Tuc,Tĩnh Túc
+13589187	Gia Hanh	18.42446	105.68717	Asia/Bangkok	Hà Tĩnh Province	
+1560525	Xuân Sơn	17.61667	106.31667	Asia/Bangkok	Quang Tri	Xuan Son
+1562357	Xã An Ngãi	10.48333	107.23333	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Xa An Ngai,An Ngai
+1567902	Si Ma Cai	22.6951	104.27857	Asia/Bangkok	Lao Cai	Ngam Pang,Si Ma Kai,Sin Ma Kai,Sin Ma Kay
+1567878	Thị Trấn Sìn Hồ	22.36647	103.23438	Asia/Bangkok	Lai Châu Province	Thi Tran Sin Ho,Sin Ho,Sinh Ho,Sinh Hồ,Tsin Ho,Tsin Hô,Tsinh Ho,Tsinh Hô
+1562568	Thị Trấn Vĩnh Tuy	22.27441	104.89091	Asia/Bangkok	Tuyen Quang	Thi Tran Vinh Tuy,Vinh Tuy,Vĩnh Tuy
+1570668	Phúc Trạch	18.13333	105.76667	Asia/Ho_Chi_Minh	Hà Tĩnh Province	Phuc Trach
+1565992	Than Uyên	21.95907	103.88001	Asia/Bangkok	Lai Châu Province	Than Uyen,Muong Than,Than Huyen,Than Uven,Than Uvên
+1577262	Phú Lộc	18.4408	105.67075	Asia/Bangkok	Hà Tĩnh Province	Phu Loc
+1578015	Liên Sơn	12.41086	108.17682	Asia/Ho_Chi_Minh	Dak Lak	Lien Son,Don Lac,Lac Thien,Lak,Lạc Thiện,Lắk,Poste du Lac,Toa Quan Truong Lac Thien,Toà Quận Trưởng Lạc Thiện
+13494381	Lay Nưa	22.01758	103.11625	Asia/Ho_Chi_Minh	Điện Biên Province	Lay Nua
+1561993	Xóm Bến Củi	11.26667	106.35	Asia/Ho_Chi_Minh	Tay Ninh	Xom Ben Cui,Ben Cui
+8526370	Nông Trường Trần Phú	21.48235	104.72878	Asia/Bangkok	Lao Cai	Nong Truong Tran Phu,Tran Phu,Trần Phú
+1572536	Quán Hành	18.77927	105.64597	Asia/Bangkok	Nghệ An Province	Quan Hanh,Nghi Loc,Nghi Lộc
+1572588	Nghĩa Đàn	19.3	105.43333	Asia/Ho_Chi_Minh	Nghệ An Province	Nghia GJan,Nghia Dan,Nghia Hun,Nghia Hung,Nghĩa Hưng,Phu Qui,Phu Quy,Thai Hoa,Thái Hõa
+1594548	A Lưới	16.27228	107.23385	Asia/Bangkok	Thừa Thiên Huế Province	A Luoi
+13589195	Thượng Lộc	18.39099	105.69995	Asia/Bangkok	Hà Tĩnh Province	Thuong Loc
+1575552	Lũng Cú	23.36106	105.31552	Asia/Ho_Chi_Minh	Tuyen Quang	Lung Cu,Long Co,Loung Ca,Loung Co,Lung Co
+1580019	Huyền Tụng	20.95	106.55	Asia/Bangkok	Hai Phong	Huyen Tung
+1564896	Thường Nga	18.45	105.66667	Asia/Bangkok	Hà Tĩnh Province	Thuong Nga,Thuong Ngo
+8309686	Pác Miầu	22.82968	105.49334	Asia/Bangkok	Cao Bằng Province	Pac Miau,Bao Lam,Bảo Lâm,Pac Mieu,Păc Miều
+1588278	Thị Trấn Bảo Lạc	22.94924	105.68046	Asia/Bangkok	Cao Bằng Province	Thi Tran Bao Lac,Bao Lac,Bảo Lạc
+13645257	Thiên Cầm	18.27836	106.07867	Asia/Bangkok	Hà Tĩnh Province	Thien Cam,Thi Tran Thien Cam,Thị Trấn Thiên Cầm
+8650753	Krông Klang	16.68906	106.8874	Asia/Bangkok	Quang Tri	Krong Klang
+13589185	Thanh Lộc	18.4784	105.71213	Asia/Bangkok	Hà Tĩnh Province	Thanh Loc
+13645260	Ba	15.96281	107.90649	Asia/Ho_Chi_Minh	Da Nang City	
+13512690	Lâm Đớt	16.07565	107.35555	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	Lam GJot,Lam Dot
+8476806	Thị Trấn Xuân Hoà	22.90243	106.07737	Asia/Bangkok	Cao Bằng Province	Thi Tran Xuan Hoa,Xuan Hoa,Xuân Hòa
+13512691	Quảng Nhâm	16.231	107.18371	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	Quang Nham,Nham,Nhâm
+13546124	Vạn Thạnh	12.67075	109.40382	Asia/Ho_Chi_Minh	Khanh Hoa	Van Thanh
+13589197	Trung Lộc	18.42402	105.73203	Asia/Bangkok	Hà Tĩnh Province	Trung Loc
+13631655	Na Mèo	20.29155	104.64657	Asia/Vientiane	Thanh Hóa Province	Na Meo,Ban Na Meo,Ban Nameo,Ban Namèo,Bản Na Mèo,Nameo,Namèo
+1573111	Nằm Vi	22.21667	102.51667	Asia/Ho_Chi_Minh	Điện Biên Province	Nam Vi
+8668502	Prao	15.92438	107.64814	Asia/Ho_Chi_Minh	Da Nang City	P Rao
+1571833	Nong Hạ	21.95	105.8	Asia/Ho_Chi_Minh	Thai Nguyen	Nong Ha
+1565495	Thôn La Vang Chinh	16.71667	107.23333	Asia/Ho_Chi_Minh	Quang Tri	Thon La Vang Chinh,La Vang,la wang,luo rong,لا وانگ,羅榮
+1570263	Phù Ninh	21.08333	105.95	Asia/Ho_Chi_Minh	Hanoi	Phu Ninh,Ninh hiep
+13589188	Khánh Lộc	18.44309	105.74056	Asia/Bangkok	Hà Tĩnh Province	Khanh Loc
+13589184	Yên Lộc	18.46476	105.70884	Asia/Ho_Chi_Minh	Hà Tĩnh Province	Yen Loc
+1583393	Thị Trấn Đình Cả	21.75218	106.07522	Asia/Bangkok	Thai Nguyen	Thi Tran GJinh Ca,Dinh Ca,Dinh Ga,Thi Tran Dinh Ca,Đình Cả
+13513036	Phổng Lăng	21.46463	103.67036	Asia/Ho_Chi_Minh	Sơn La Province	Phong Lang
+1560578	Xuân Lạc	19	105.28333	Asia/Ho_Chi_Minh	Nghệ An Province	Xuan Lac
+8381808	Bộc Bố	22.61206	105.66707	Asia/Bangkok	Thai Nguyen	Boc Bo
+13589196	Tiến Lộc	18.42942	105.79552	Asia/Bangkok	Hà Tĩnh Province	Tien Loc
+13589192	Song Lộc	18.48036	105.67873	Asia/Bangkok	Hà Tĩnh Province	Song Loc
+1570043	Phương Linh	21.46709	105.09871	Asia/Ho_Chi_Minh	Phu Tho	Phuong Linh
+1585312	Chợ Rã	22.45	105.7	Asia/Ho_Chi_Minh	Thai Nguyen	Cho Ra,Cho Ba
+10275425	Hòa Hợp	18.3114	105.9099	Asia/Ho_Chi_Minh	Hà Tĩnh Province	Hoa Hop
+13589189	Kim Lộc	18.49069	105.68313	Asia/Bangkok	Hà Tĩnh Province	Kim Loc
+8232480	Pú Hồng	21.0696	103.23711	Asia/Ho_Chi_Minh	Điện Biên Province	Pu Hong
+1594525	An Bá	14.98333	108.85	Asia/Ho_Chi_Minh	Quang Ngai	An Ba,Dong Xuan
+13512694	Trung Sơn	16.32497	107.16051	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	Trung Son
+1593039	Ấp Long Thọ	10.13333	106.03333	Asia/Ho_Chi_Minh	Vinh Long	Ap Long Tho,Long Tho
+13589186	Vĩnh Lộc	18.44949	105.72107	Asia/Bangkok	Hà Tĩnh Province	Vinh Loc
+1564065	Thị Trấn Trạm Tấu	21.46659	104.37966	Asia/Ho_Chi_Minh	Lao Cai	Thi Tran Tram Tau,Tham Tau,Tram Tau,Trạm Tấu
+1581800	Giáo Liêm	16.85	107.15	Asia/Ho_Chi_Minh	Quang Tri	Giao Liem
+10178260	Xóm Mười Lăm	19.2232	105.65717	Asia/Bangkok	Nghệ An Province	Xom Muoi Lam,Xom 15,Xóm 15
+1570907	Thị Trấn Phố Bảng	23.25432	105.18448	Asia/Ho_Chi_Minh	Tuyen Quang	Thi Tran Pho Bang,Pho Bang
+1586153	Cao Ký	21.98333	105.85	Asia/Ho_Chi_Minh	Thai Nguyen	Cao Ky
+1581341	Hạ Hiệu	22.43333	105.85	Asia/Ho_Chi_Minh	Thai Nguyen	Ha Hieu,Pia Hieu
+13494293	Long Cốc	21.11842	105.06047	Asia/Bangkok	Phu Tho	Long Coc
+1572526	Nghi Xuân	18.658	105.752	Asia/Bangkok	Hà Tĩnh Province	Nghi Xuan,Uy Vien
+13645269	A Tiêng	15.90577	107.49077	Asia/Ho_Chi_Minh	Da Nang City	A Tieng
+13589198	Trường Lộc	18.46586	105.69331	Asia/Bangkok	Hà Tĩnh Province	Truong Loc
+8637745	Vũ Quang	18.38385	105.5059	Asia/Bangkok	Hà Tĩnh Province	Vu Quang
+13512692	Sơn Thủy	16.25282	107.27268	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	Son Thuy
+13512681	A Ngo	16.25772	107.2438	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	
+1585324	Chợ Mới	21.88374	105.77281	Asia/Bangkok	Thai Nguyen	Cho Moi
+1576275	Lao Chải	22.31377	103.86844	Asia/Ho_Chi_Minh	Lao Cai	Lao Chai,Lao Chaj,Lao Tchay,Лао Чай
+13645272	Bha Lê	15.97318	107.51049	Asia/Ho_Chi_Minh	Da Nang City	Bha Le,B Ha Lee,B Ha Lêê
+1568039	Sà Phìn	23.26667	105.25	Asia/Ho_Chi_Minh	Tuyen Quang	Sa Phin
+13645259	A Ting	15.98626	107.82744	Asia/Ho_Chi_Minh	Da Nang City	
+13645264	Sông Kôn	15.99395	107.76734	Asia/Ho_Chi_Minh	Da Nang City	Song Kon
+13645263	Mà Cooi	15.83646	107.69428	Asia/Ho_Chi_Minh	Da Nang City	Ma Cooi,Ma Cooih,Mà Cooih
+13512688	Hồng Vân	16.36458	107.12174	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	Hong Van
+13645262	Jơ Ngây	15.92861	107.77349	Asia/Ho_Chi_Minh	Da Nang City	Jo Ngay
+1566960	Tân Hiệp	15.95	108.5	Asia/Ho_Chi_Minh		Tan Hiep,Tan Hop Phuong
+1568098	Sằng Uỷ	22.7	106.55	Asia/Bangkok	Cao Bằng Province	Sang Uy
+8656223	A Roàng Hai	16.11247	107.39699	Asia/Bangkok	Thừa Thiên Huế Province	A Roang Hai,A Roang,A Roang 2,A Roàng,A Roàng 2
+1594211	An Thới	10.01914	104.01499	Asia/Ho_Chi_Minh	An Giang	An Thoi
+13645276	Lăng	15.82581	107.45631	Asia/Ho_Chi_Minh	Da Nang City	Lang
+1575247	Lương Bằng	21.64841	105.02855	Asia/Ho_Chi_Minh	Phu Tho	Luong Bang
+13512695	Thổ Châu	9.30313	103.4755	Asia/Ho_Chi_Minh		Tho Chau
+13645271	A Xan	15.80769	107.31603	Asia/Ho_Chi_Minh	Da Nang City	
+13645270	A Vương	15.96545	107.54911	Asia/Ho_Chi_Minh	Da Nang City	A Vuong,Vuong,Vương
+13512687	Hồng Thượng	16.18567	107.26085	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	Hong Thuong
+13645261	Ka Dăng	15.8807	107.80847	Asia/Ho_Chi_Minh	Da Nang City	Ka Dang
+13645274	Dang	15.82668	107.57861	Asia/Ho_Chi_Minh	Da Nang City	
+13512683	Hồng Bắc	16.27728	107.18339	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	Hong Bac
+1593306	Ấp Hòa Thanh	11.03333	108.16667	Asia/Ho_Chi_Minh	Lam Dong	Ap Hoa Thanh,Hoa Thanh,Hòa Thanh,Vinh Hoa
+13512685	Hồng Kim	16.33523	107.23719	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	Hong Kim
+11496092	Hoàng Sa	16.66657	112.72541	Asia/Ho_Chi_Minh	Da Nang City	Hoang Sa,Goangsha,Khoangsha,hoansa,Гоанґша,Хоангша,ホアンサ
+13645273	Ch’ Ơm	15.79656	107.26949	Asia/Ho_Chi_Minh	Da Nang City	Ch' Om,Ch'om,Ch'ơm
+13645275	Ga Ri	15.74658	107.2655	Asia/Ho_Chi_Minh	Da Nang City	
+13645266	Tư	16.01692	107.91044	Asia/Ho_Chi_Minh	Da Nang City	Tu
+1560065	Yên Thượng	18.88333	105.28333	Asia/Ho_Chi_Minh	Nghệ An Province	Yen Thuong
+13512684	Hồng Hạ	16.30055	107.31292	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	Hong Ha
+13645258	A Rooi	15.87548	107.62824	Asia/Ho_Chi_Minh	Da Nang City	A Rooih
+13512682	Đông Sơn	16.11259	107.31998	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	GJong Son,Dong Son
+13645277	Tr'Hy	15.79595	107.36554	Asia/Ho_Chi_Minh	Da Nang City	
+13512686	Hồng Thái	16.18436	107.20714	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	Hong Thai
+13645267	Za Hung	15.89226	107.67665	Asia/Ho_Chi_Minh	Da Nang City	
+10631710	Cát Cát	22.33052	103.82485	Asia/Bangkok	Lao Cai	Cat Cat,Kat Kat,Кат Кат
+8656219	Hương Nguyên	16.23873	107.44103	Asia/Bangkok	Thừa Thiên Huế Province	Huong Nguyen
+13512689	Phú Vinh	16.22798	107.29625	Asia/Ho_Chi_Minh	Thừa Thiên Huế Province	Phu Vinh
+13645265	Tà Lu	15.96747	107.68839	Asia/Ho_Chi_Minh	Da Nang City	Ta Lu
+10275035	Tân Tiến	18.43135	105.79603	Asia/Bangkok	Hà Tĩnh Province	Tan Tien
+13645268	A Nông	15.97078	107.47161	Asia/Ho_Chi_Minh	Da Nang City	A Nong
+1567178	Tam Đảo	21.39324	105.61441	Asia/Bangkok	Phu Tho	Tam GJao,Tam Dao,Trai Ngau
+13535608	Bạch Long Vĩ	20.13148	107.73078	Asia/Bangkok	Hai Phong	Bach Long Vi
+1560078	Yên Thành	18.99856	105.47116	Asia/Bangkok	Nghệ An Province	Yen Thanh
+1560143	Yên Ninh	20.18396	106.06121	Asia/Bangkok	Ninh Binh	Yen Ninh
+1560227	Yến Lạc	22.23693	106.18149	Asia/Bangkok	Thai Nguyen	Yen Lac,Yên Lạc
+1560229	Yên Lạc	21.23646	105.57297	Asia/Bangkok	Phu Tho	Yen Lac,Yên Lac
+1560336	Yên Châu	21.04584	104.30101	Asia/Bangkok	Sơn La Province	Yen Chau,Muong Vat
+1562308	Gia Ray	10.92615	107.40172	Asia/Ho_Chi_Minh	Dong Nai	Xa Gia Ray,Xã Gia Ray
+1562418	Vũng Liêm	10.09576	106.18548	Asia/Ho_Chi_Minh	Vinh Long	Vung Liem
+1562464	Võ Xu	11.18691	107.56025	Asia/Ho_Chi_Minh	Lam Dong	Vo Xu,Xo Xu,Xõ Xu
+1562592	Vĩnh Thuận	9.50802	105.25747	Asia/Ho_Chi_Minh	An Giang	Vinh Thuan
+1562611	Vĩnh Thạnh	14.10884	108.78381	Asia/Ho_Chi_Minh	Gia Lai	Vinh Thanh,Vinh Thinh
+1562697	Vĩnh Lộc	20.05438	105.61567	Asia/Bangkok	Thanh Hóa Province	Vinh Loc,Nhan Lo
+1562782	Vĩnh Bình	10.34498	106.58056	Asia/Ho_Chi_Minh	Dong Thap	Vinh Binh,Hoa Dong,Vinh Loi
+1562984	Văn Quan	21.86516	106.53925	Asia/Bangkok	Lạng Sơn Province	Van Quan
+1563006	Vạn Giã	12.69203	109.22069	Asia/Ho_Chi_Minh	Khanh Hoa	Van Gia,Van Ninh,Vạn Ninh
+1563139	Vân Đình	20.73514	105.77236	Asia/Bangkok	Hanoi	Van GJinh,Van Dinh
+1563141	Văn Điển	20.9463	105.845	Asia/Bangkok	Hanoi	Van GJien,Van Dien
+1563169	Vân Canh	13.61945	108.99805	Asia/Ho_Chi_Minh	Gia Lai	Van Canh
+1563265	Tuy Phước	13.82738	109.16651	Asia/Ho_Chi_Minh	Gia Lai	Tuy Phuoc,Trung Tin,Trung Tín,Tuy Phươc
+1563359	Hòa Bình	19.26393	104.47232	Asia/Bangkok	Nghệ An Province	Hoa Binh,Cua Rao,Cus Rao,Kua Rao,Tuong Duong,Tương Dương
+1563370	Tư Nghĩa	15.08451	108.826	Asia/Ho_Chi_Minh	Quang Ngai	Tu Nghia,La Ha,La Hà
+1563823	Tri Tôn	10.4202	105.00073	Asia/Ho_Chi_Minh	An Giang	Tri Ton
+1563977	Trà Ôn	9.96261	105.92168	Asia/Ho_Chi_Minh	Vinh Long	Tra On
+1564238	Trà Cú	9.69774	106.25834	Asia/Ho_Chi_Minh	Vinh Long	Tra Cu,Huong Tra Cu,Hương Trà Cú
+1564257	Trà Bồng	15.25569	108.51722	Asia/Ho_Chi_Minh	Quang Ngai	Tra Bong,Tra Xuan,Trà Xuân
+1564548	Tĩnh Gia	19.44645	105.77861	Asia/Bangkok	Thanh Hóa Province	Tinh Gia
+1564576	Tiểu Cần	9.81166	106.19067	Asia/Ho_Chi_Minh	Vinh Long	Tieu Can
+1564629	Tiên Phước	15.48819	108.30736	Asia/Ho_Chi_Minh	Da Nang City	Tien Phuoc,Phuoc An,Phước An,Tien Ky,Tiên Kỳ
+1564818	Thủ Thừa	10.60232	106.40207	Asia/Ho_Chi_Minh	Tay Ninh	Thu Thua,Cho Thu Thua
+1564835	Thường Xuân	19.90294	105.34723	Asia/Bangkok	Thanh Hóa Province	Thuong Xuan
+1565115	Thọ Xuân	19.93133	105.52179	Asia/Bangkok	Thanh Hóa Province	Tho Xuan,Quan Phu
+1565760	Ái Tử	16.76886	107.16504	Asia/Bangkok	Quang Tri	Ai Tu,Thon Ai Tu,Thôn Ái Tử
+1566053	Thanh Sơn	21.19867	105.17892	Asia/Bangkok	Phu Tho	Thanh Son,Huyen Thanh Son,Huyện Thanh Sơn
+1566093	Thanh Nê	20.3881	106.43834	Asia/Bangkok	Hưng Yên Province	Thanh Ne
+1566206	Thanh Chương	18.77877	105.33356	Asia/Bangkok	Nghệ An Province	Thanh Chuong
+1566226	Thanh Bình	10.5619	105.48411	Asia/Ho_Chi_Minh	Dong Thap	Thanh Binh
+1566378	Kim Tân	20.13053	105.67454	Asia/Bangkok	Thanh Hóa Province	Kim Tan,Thach Thanh,Thạch Thành
+1566889	Đầm Dơi	8.99214	105.19602	Asia/Ho_Chi_Minh	Ca Mau	GJam Doi,Dam Doi,Tan Long,Tân Long,Xom Tan Long
+1566912	Tân Kỳ	19.04756	105.26807	Asia/Bangkok	Nghệ An Province	Tan Ky
+1566958	Tánh Linh	11.08421	107.68095	Asia/Ho_Chi_Minh	Lam Dong	Tanh Linh,Lac Tanh,Lạc Tánh,Thanh Linh,Xa Lac Tanh,Xã Lạc Tánh
+1566962	Tân Hiệp	10.44905	106.34386	Asia/Ho_Chi_Minh	Dong Thap	Tan Hiep,Ben Tranh
+1566963	Tân Hiệp	10.11709	105.28578	Asia/Ho_Chi_Minh	An Giang	Tan Hiep
+1567201	Tam Bình	10.04811	106.00017	Asia/Ho_Chi_Minh	Vinh Long	Tam Binh
+1567221	Thị Trấn Tà Lùng	22.4979	106.5669	Asia/Ho_Chi_Minh	Cao Bằng Province	Thi Tran Ta Lung,Ta Lung,Tà Lùng
+1567617	Sơn Tịnh	15.15856	108.79582	Asia/Ho_Chi_Minh	Quang Ngai	Son Tinh
+1567646	Sơn Hà	15.04193	108.46973	Asia/Ho_Chi_Minh	Quang Ngai	Son Ha,La Lang,Le Lang
+1567649	Sơn Dương	21.69676	105.39901	Asia/Bangkok	Tuyen Quang	Son Duong,Dong Chau,Huyen Son Duong,Huyên Sơn Dương,Thuong Chau,Thượng Châu
+1567701	Sông Mã	21.05091	103.74987	Asia/Bangkok	Sơn La Province	Song Ma,Ban Na Nhiu,Bản Na Nhiu
+1568526	Mường Chiên	21.8424	103.56608	Asia/Bangkok	Sơn La Province	Muong Chien,Quinh Nhai,Quynh Nhai,Quỳnh Nhai
+1568540	Quỳnh Côi	20.66192	106.32744	Asia/Bangkok	Hưng Yên Province	Quynh Coi
+1568593	Quỳ Hợp	19.32546	105.18251	Asia/Bangkok	Nghệ An Province	Quy Hop,Qui Hop,Quì Hợp
+1568605	Quy Đạt	17.80459	105.97044	Asia/Bangkok	Quang Tri	Quy GJat,Oui Dat,Qui Dat,Qui Đạt,Quy Dat
+1568608	Quỳ Châu	19.55206	105.09387	Asia/Bangkok	Nghệ An Province	Quy Chau,Ke Bon,Phu Qui Chau,Qui Chau,Quí Châu,Qùy Chau
+1568619	Kim Sơn	19.60409	104.91903	Asia/Bangkok	Nghệ An Province	Kim Son,Que Phong,Quế Phong
+1568706	Quan Hóa	20.38481	105.10024	Asia/Bangkok	Thanh Hóa Province	Quan Hoa
+1568717	Quảng Yên	20.9421	106.8027	Asia/Bangkok	Quảng Ninh	Quang Yen,Kang Yen,Kwang Yen
+1568728	Thị Trấn Quảng Uyên	22.69499	106.44235	Asia/Bangkok	Cao Bằng Province	Thi Tran Quang Uyen,Quang Uyen,Quảng Uyên
+1569620	Plei Kần	14.70495	107.6862	Asia/Ho_Chi_Minh	Quang Ngai	Plei Kan,Plei Can,Plei Cần,Polei Kan,Pơlei Kan
+1569806	Phù Yên	21.26331	104.64439	Asia/Bangkok	Sơn La Province	Phu Yen
+1569850	Phú Vang	16.43911	107.71438	Asia/Bangkok	Thừa Thiên Huế Province	Phu Vang
+1569898	Phủ Thông	22.27314	105.87943	Asia/Bangkok	Thai Nguyen	Phu Thong
+1569991	Phú Phong	13.90964	108.91903	Asia/Ho_Chi_Minh	Gia Lai	Phu Phong
+1570319	Phụng Hiệp	9.77972	105.7338	Asia/Ho_Chi_Minh	Can Tho City	Phung Hiep,Cay Duong,Cây Dương,Phung Niep,Phuong Heip
+1570352	Phù Mỹ	14.17182	109.04888	Asia/Ho_Chi_Minh	Gia Lai	Phu My
+1570752	Phù Cát	14.00316	109.05804	Asia/Ho_Chi_Minh	Gia Lai	Phu Cat,Ngo May,Ngô Mây
+1570815	Phong Thổ	22.54433	103.29776	Asia/Bangkok	Lai Châu Province	Phong Tho,Muong So
+1570906	Bến Sung	19.63141	105.57815	Asia/Bangkok	Thanh Hóa Province	Ben Sung,Pho Ben Sung,Pho Beu Sung,Phố Bến Sung
+1571029	Phát Diệm	20.09054	106.08323	Asia/Bangkok	Ninh Binh	Phat Diem,Fak Diem
+1571768	Núi Đèo	20.91569	106.6744	Asia/Bangkok	Hai Phong	Nui GJeo,Nui Deo
+1571954	Ninh Giang	20.73083	106.39789	Asia/Bangkok	Hai Phong	Vinh-Ninh
+1572018	Như Quỳnh	20.98167	105.98486	Asia/Bangkok	Hưng Yên Province	Nhu Quynh,Phu Quynh
+1572071	Nho Quan	20.32279	105.75189	Asia/Bangkok	Ninh Binh	Pho Nho Quan,Phu Nho Quan,Phủ Nho Quan
+1572074	Nhơn Trạch	10.72294	106.88341	Asia/Ho_Chi_Minh	Dong Nai	Nhon Trach,Phu Thanh
+1572368	Ngô Đồng	20.28296	106.44347	Asia/Bangkok	Ninh Binh	Ngo GJong,Ngo Dong,Ngô Dong
+1572446	Ngọc Lặc	20.09189	105.36761	Asia/Bangkok	Thanh Hóa Province	Ngoc Lac,Huong Ngoc Lac,Hương Ngọc Lac,Ngọc Lac
+1572508	Tiền Hải	20.40557	106.50365	Asia/Bangkok	Hưng Yên Province	Tien Hai,Ngoai De,Ngoại Đê
+1572575	Nghĩa Hành	15.04568	108.77724	Asia/Ho_Chi_Minh	Quang Ngai	Nghia Hanh,Cho Chua,Chợ Chùa
+1573524	Nam Đàn	18.728	105.498	Asia/Bangkok	Nghệ An Province	Nam GJan,Nam Dan
+1573993	Mỹ Xuyên	9.56006	105.98984	Asia/Ho_Chi_Minh	Can Tho City	My Xuyen
+1574024	Mỹ Thọ	10.44267	105.69508	Asia/Ho_Chi_Minh	Dong Thap	My Tho
+1574093	Mỹ Lộc	20.44111	106.10238	Asia/Bangkok	Ninh Binh	My Loc
+1574148	Thạnh Mỹ	15.74889	107.83678	Asia/Ho_Chi_Minh	Da Nang City	Thanh My,My Hiep,Mỹ Hiệp
+1574307	Mường Lát	20.52915	104.60138	Asia/Bangkok	Thanh Hóa Province	Muong Lat,Gian Canh
+1574362	Mù Cang Chải	21.85125	104.08954	Asia/Bangkok	Lao Cai	Mu Cang Chai
+1574546	Mộ Đức	14.95513	108.88586	Asia/Ho_Chi_Minh	Quang Ngai	Mo GJuc,Mo Duc
+1574561	Mộc Châu	20.85199	104.62177	Asia/Bangkok	Sơn La Province	Moc Chau,Na Bo
+1574568	Mỏ Cày	10.13312	106.33519	Asia/Ho_Chi_Minh	Vinh Long	Mo Cay
+1574638	Minh Lương	9.90248	105.1595	Asia/Ho_Chi_Minh	An Giang	Minh Luong,Minh Hoa,Minh Hòa
+1574654	Minh Long	14.93218	108.70328	Asia/Ho_Chi_Minh	Quang Ngai	Ming Long,Poste de Minh Long
+1575080	Ma Đa Gui	11.38702	107.53508	Asia/Ho_Chi_Minh	Lam Dong	Ma GJa Gui,Ma Da Gui,Madagui
+1575689	Long Phú	9.61025	106.11881	Asia/Ho_Chi_Minh	Can Tho City	Long Phu,Bang Long,Bàng Long,Huong Long Phu,Hương Long Phú
+1575965	Liễu Đề	20.22095	106.18747	Asia/Bangkok	Ninh Binh	Lieu GJe,Lien De,Lieu De,Lieu Đê
+1575993	Liên Hương	11.22761	108.72366	Asia/Ho_Chi_Minh	Lam Dong	Lien Huong,Long Huong
+1576073	Kiến Giang	17.22328	106.79011	Asia/Bangkok	Quang Tri	Kien Giang,Le Thuy,Let Thuy,Lệ Thủy,Tan Hau,Tân Hậu
+1576233	Lấp Vò	10.36161	105.51924	Asia/Ho_Chi_Minh	Dong Thap	Lap Vo
+1577285	Lũng Hồ	22.98479	105.23983	Asia/Bangkok	Tuyen Quang	Lung Ho,Lang Ho,Làng Ho
+1577635	Lang Chánh	20.15611	105.24223	Asia/Bangkok	Thanh Hóa Province	Lang Chanh,Huong Lang Chanh,Hương Lang Chánh,Lang Chieng Trai,Làng Chiêng Trai
+1577929	Lái Thiêu	10.90512	106.69949	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Lai Thieu
+1577958	Lai Cách	20.93252	106.24756	Asia/Bangkok	Hai Phong	Lai Cach
+1578066	Lạc Dương	12.00405	108.41905	Asia/Ho_Chi_Minh	Lam Dong	Lac Duong,Binh Ninh
+1578127	Mường Xén	19.39795	104.15239	Asia/Bangkok	Nghệ An Province	Muong Xen,Ky Son,Kỳ Sơn,Muong Sen,Muong Xén
+1578828	Kinh Môn	20.98962	106.5551	Asia/Bangkok	Hai Phong	Kinh Mon,Phu-Kinh-Mon
+1578947	Kim Bài	20.85265	105.76963	Asia/Bangkok	Hanoi	Kim Bai
+1578998	Kiên Lương	10.28624	104.64616	Asia/Ho_Chi_Minh	An Giang	Kien Luong
+1579739	Kẻ Sặt	20.91007	106.14771	Asia/Bangkok	Hai Phong	Ke Sat
+1579743	Kế Sách	9.76743	105.98574	Asia/Ho_Chi_Minh	Can Tho City	Ke Sach
+1580054	Hữu Lũng	21.5056	106.34459	Asia/Bangkok	Lạng Sơn Province	Huu Lung,Lang Met
+1580136	Hương Canh	21.27882	105.64697	Asia/Bangkok	Phu Tho	Huong Canh,Huang Canh
+1580421	Hòn Đất	10.18462	104.92959	Asia/Ho_Chi_Minh	An Giang	Hon GJat,Hon Dat,Ngoc Hon Doc,Xom Hon Dat,Xóm Hòn Đất
+1580572	Hóc Môn	10.8891	106.59533	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Hoc Mon
+1580593	Hòa Vang	15.98764	108.13893	Asia/Ho_Chi_Minh	Da Nang City	Hoa Vang
+1580754	Hòa Mạc	20.64173	105.989	Asia/Bangkok	Ninh Binh	Hoa Mac,Hoa Mao
+1580793	Hoài Ân	14.36352	108.96476	Asia/Ho_Chi_Minh	Gia Lai	Hoai An,Tang Bat Ho,Tăng Bạt Hổ
+1581268	Thị Trấn Thanh Nhật	22.68749	106.67004	Asia/Bangkok	Cao Bằng Province	Thi Tran Thanh Nhat,Ha Lang,Hạ Lang
+1581274	Hà Lam	15.73871	108.35062	Asia/Ho_Chi_Minh	Da Nang City	Ha Lam
+1581317	Hải Lăng	16.69347	107.25124	Asia/Bangkok	Quang Tri	Hai Lang,Thon Dien Sanh,Thôn Diên Sanh
+1581339	Hạ Hòa	21.56302	105.00512	Asia/Bangkok	Phu Tho	Ha Hoa,Hạ Hoa
+1581483	Gò Quao	9.7332	105.27393	Asia/Ho_Chi_Minh	An Giang	Go Quao,Kien Hung,Kiên Hưng
+1581613	Giồng Riềng	9.90974	105.31433	Asia/Ho_Chi_Minh	An Giang	Giong Rieng,Kien Binh,Kiên Bình
+1582062	Duy Xuyên	15.82898	108.25956	Asia/Ho_Chi_Minh	Da Nang City	Duy Xuyen,Nam Phuoc,Nam Phước
+1582187	Đức Phong	11.81346	107.24433	Asia/Ho_Chi_Minh	Dong Nai	GJuc Phong,Bu Dang,Bù Đăng,Duc Phong
+1582203	Đắk Mil	12.44957	107.62237	Asia/Ho_Chi_Minh	Lam Dong	GJak Mil,Dak Mil,Duc Lap,Duc Minh,Tram de Dak Mil,Đức Lập,Đức Minh
+1582431	Đồng Xuân	13.37732	109.10807	Asia/Ho_Chi_Minh	Dak Lak	GJong Xuan,Dong Xuan,La Hai
+1582743	Đồng Mỏ	21.65701	106.57832	Asia/Bangkok	Lạng Sơn Province	GJong Mo,Dong Mo
+1583168	Anh Son	18.969	105.075	Asia/Bangkok	Nghệ An Province	Cho Do Luong,Cho Dô Lương,Do Luong,Đô Lương
+1583240	Đoan Hùng	21.62254	105.18462	Asia/Bangkok	Phu Tho	GJoan Hung,Doan Hung,Huyen Doan Hung,Huyện Đoan Hùng,Phu Doan
+1583342	Đình Lập	21.54633	107.09812	Asia/Bangkok	Lạng Sơn Province	GJinh Lap,Dinh Lap
+1583432	Di Linh	11.58153	108.07641	Asia/Ho_Chi_Minh	Lam Dong	Djiring,Djring,Jiring
+1583468	Diên Khánh	12.2549	109.09332	Asia/Ho_Chi_Minh	Khanh Hoa	Dien Khanh,Kanh-Hoa,Kank Hoa,Khan' Hoa,Khanh Hoa,Khan’ Hoa
+1583497	Diêm Điền	20.55832	106.56882	Asia/Bangkok	Hưng Yên Province	Diem GJien,Diem Dien,Diễm Điên,Giemdiem
+1583699	Dầu Tiếng	11.2741	106.35879	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Dau Tieng,Quan Dau Tieng,Tri Tam,Tri Tâm,Xom Dau Tieng
+1584099	Đắk Song	12.25518	107.60924	Asia/Ho_Chi_Minh	Lam Dong	GJak Song,Dak Song,Dao Thong,Xuong Cua May Dak Song,Xưởng Cưa Máy Dak Song,Đak Song
+1584427	Đắk Tô	14.66092	107.8389	Asia/Ho_Chi_Minh	Quang Ngai	GJak To,Dac To,Dak To,Dak Tô,Quan Dak To,Quận Dak To,Đắc Tô
+1584613	Củng Sơn	13.04998	108.97895	Asia/Ho_Chi_Minh	Dak Lak	Cung Son,Son Hoa,Sơn Hòa
+1584909	Con Cuông	19.04996	104.88124	Asia/Bangkok	Nghệ An Province	Con Cuong
+1585243	Chúc Sơn	20.92375	105.70155	Asia/Bangkok	Hanoi	Chuc Son
+1585332	Chợ Lách	10.26032	106.11892	Asia/Ho_Chi_Minh	Vinh Long	Cho Lach,Cholac,Chơ Lách
+1585343	Giồng Trôm	10.15021	106.50606	Asia/Ho_Chi_Minh	Vinh Long	Giong Trom,Cho Giong Trom,Chợ Giồng Trôm,Giomtrom
+1585346	Chợ Gạo	10.34984	106.4634	Asia/Ho_Chi_Minh	Dong Thap	Cho Gao
+1585356	Chợ Chu	21.90724	105.64219	Asia/Bangkok	Thai Nguyen	Cho Chu
+1585457	Chí Thạnh	13.30845	109.21522	Asia/Ho_Chi_Minh	Dak Lak	Chi Thanh,Chi Thank,Chí Thậnk
+1585478	Chi Nê	20.49056	105.778	Asia/Bangkok	Phu Tho	Chi Ne
+1585975	Cầu Kè	9.8724	106.05497	Asia/Ho_Chi_Minh	Vinh Long	Cau Ke,Huong Cau Ke,Hương Cầu Kè,Tam Can
+1585982	Cầu Giát	19.146	105.63089	Asia/Bangkok	Nghệ An Province	Cau Giat,Quynh Luu
+1586330	Cẩm Thủy	20.20866	105.4695	Asia/Bangkok	Thanh Hóa Province	Cam Thuy,Huong Cam Thuy,Hương Cẩm Thủy
+1586502	Cái Tàu Hạ	10.25973	105.87044	Asia/Ho_Chi_Minh	Dong Thap	Cai Tau Ha,Ai Tau Ha,Cao Tao Ha
+1586524	Cái Nước	8.94231	105.01411	Asia/Ho_Chi_Minh	Ca Mau	Cai Nuoc
+1586530	Cái Nhum	10.17412	106.11051	Asia/Ho_Chi_Minh	Vinh Long	Cai Nhum,Minh Duc,Minh Đúc
+1587488	Bồng Sơn	14.42907	109.0156	Asia/Ho_Chi_Minh	Gia Lai	Bong Son,Hoai Nhon,Hoài Nhon
+1587613	Bù Đốp	11.95486	106.80018	Asia/Ho_Chi_Minh	Dong Nai	Bu GJop,Bo Duc,Bu Dop,Bô Dức,Quan Ba Duc,Quan Bo Duc,Quận Bá Đức,Quận Bố Đức,Xa Phuoc Loc,Xã Phươc Lộc
+1587791	Bình Sơn	15.29776	108.76124	Asia/Ho_Chi_Minh	Quang Ngai	Binh Son,Chau O,Châu Ổ
+1587866	Bình Gia	21.96094	106.36448	Asia/Bangkok	Lạng Sơn Province	Binh Gia,Pho Binh Gia,Phố Bình Gia
+1587883	Bình Đại	10.18964	106.69149	Asia/Ho_Chi_Minh	Vinh Long	Binh GJai,Binh Dai
+1587888	Tân Túc	10.69541	106.59128	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Tan Tuc,Binh Chanh,Bình Chánh
+1588057	Bến Cầu	11.11051	106.17924	Asia/Ho_Chi_Minh	Tay Ninh	Ben Cau,Ap Ben Cau,Hieu Thien
+1588178	Ba Tri	10.04427	106.5902	Asia/Ho_Chi_Minh	Vinh Long	
+1588182	Ba Tơ	14.7636	108.73223	Asia/Ho_Chi_Minh	Quang Ngai	Ba To
+1588316	Bẩn Yên Nhân	20.93653	106.05711	Asia/Bangkok	Hưng Yên Province	Ban Yen Nhan,My Hao,Mỹ Hào
+1591422	Bắc Yên	21.24626	104.43281	Asia/Bangkok	Sơn La Province	Bac Yen
+1591435	Bắc Sơn	21.89999	106.32077	Asia/Bangkok	Lạng Sơn Province	Bac Son
+1591522	Bắc Hà	22.53911	104.29305	Asia/Bangkok	Lao Cai	Bac Ha,Pa Kha
+1592152	Tân Trụ	10.51271	106.50762	Asia/Ho_Chi_Minh	Tay Ninh	Tan Tru,Ap Tan Thuan,Ấp Tân Thuận
+1594371	An Lão	14.61241	108.8899	Asia/Ho_Chi_Minh	Gia Lai	An Lao
+1594454	An Dương	20.86382	106.6133	Asia/Bangkok	Hai Phong	An Duong
+1594496	An Châu	21.33465	106.84934	Asia/Bangkok	Bac Ninh	An Chau
+1594518	An Biên	9.81532	105.06366	Asia/Ho_Chi_Minh	An Giang	An Bien
+1904560	Quận Bảy	10.7118	106.73643	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Quan Bay,Phu My,Phú Mỹ,Quan 7,Quận 7
+1941427	Tam Điệp	20.15635	105.91737	Asia/Bangkok	Ninh Binh	Tam GJiep,Tam Diep
+1942015	Châu Thành	9.86989	106.34939	Asia/Ho_Chi_Minh	Vinh Long	Chau Thanh,Huong Chau Thanh,Hương Châu Thành
+8200099	Yên Lập	21.34705	105.05739	Asia/Bangkok	Phu Tho	Yen Lap,Huyen Yen Lap,Huyện Yên Lập
+8200205	Thanh Ba	21.49881	105.14104	Asia/Bangkok	Phu Tho	Huyen Thanh Hoa,Huyện Thanh Hòa
+8200212	Sông Thao	21.4213	105.13374	Asia/Bangkok	Phu Tho	Song Thao,Huyen Song Thao,Huyện Sông Thao
+8200783	Hưng Hóa	21.25487	105.2953	Asia/Bangkok	Phu Tho	Hung Hoa,Huyen Tam Thanh,Huyện Tam Thanh
+8200836	Phong Châu	21.4068	105.31228	Asia/Bangkok	Phu Tho	Phong Chau,Huyen Phong Chau,Huyện Phong Châu
+8309683	Tân Việt	22.86407	105.45905	Asia/Bangkok	Cao Bằng Province	Tan Viet
+8310244	Lập Thạch	21.41539	105.46081	Asia/Bangkok	Phu Tho	Lap Thach
+8336866	An Châu	10.44559	105.38622	Asia/Ho_Chi_Minh	An Giang	An Chau
+8337809	Tầm Vu	10.44114	106.46793	Asia/Ho_Chi_Minh	Tay Ninh	Tam Vu
+8340623	Gia Bình	21.05938	106.17468	Asia/Bangkok	Bac Ninh	Gia Binh
+8340640	Thứa	21.01937	106.20044	Asia/Bangkok	Bac Ninh	Thua
+8340649	Chờ	21.19491	105.95471	Asia/Bangkok	Bac Ninh	Cho
+8340703	Hồ	21.06308	106.0857	Asia/Bangkok	Bac Ninh	Ho
+8341023	Thị Trấn Gành Hào	9.03183	105.42115	Asia/Ho_Chi_Minh	Ca Mau	Thi Tran Ganh Hao
+8341032	Thị Trấn Ngan Dừa	9.56703	105.45019	Asia/Ho_Chi_Minh	Ca Mau	Thi Tran Ngan Dua
+8341039	Thị Trấn Phước Long	9.43753	105.46217	Asia/Ho_Chi_Minh	Ca Mau	Thi Tran Phuoc Long
+8341049	Thị Trấn Giá Rai	9.23789	105.45524	Asia/Ho_Chi_Minh	Ca Mau	Thi Tran Gia Rai
+8341067	Thị Trấn Hòa Bình	9.28471	105.62916	Asia/Ho_Chi_Minh	Ca Mau	Thi Tran Hoa Binh
+8375952	Cái Dầu	10.56982	105.22953	Asia/Ho_Chi_Minh	An Giang	Cai Dau
+8376452	Cầu Gồ	21.47679	106.12653	Asia/Bangkok	Bac Ninh	Cau Go
+8376497	Đồi Ngô	21.30626	106.38673	Asia/Bangkok	Bac Ninh	GJoi Ngo
+8376580	Neo	21.20048	106.24739	Asia/Bangkok	Bac Ninh	
+8376599	Bích Động	21.27421	106.10069	Asia/Bangkok	Bac Ninh	Bich GJong
+8376620	Thắng	21.35505	105.98344	Asia/Bangkok	Bac Ninh	Thang
+8381874	Bằng Lũng	22.15777	105.59559	Asia/Bangkok	Thai Nguyen	Bang Lung
+8421407	Thị Trấn Long Điền	10.48557	107.21226	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Thi Tran Long GJien
+8425650	Thị Trấn Tủa Chùa	21.85771	103.3426	Asia/Bangkok	Điện Biên Province	Thi Tran Tua Chua
+8425679	Điện Biên Đông	21.29673	103.22009	Asia/Bangkok	Điện Biên Province	GJien Bien GJong,Dien Bien Dong
+8425689	Thị Trấn Điện Biên	21.2596	103.0344	Asia/Bangkok	Điện Biên Province	Thi Tran GJien Bien
+8456727	Tam Đường	22.31812	103.62619	Asia/Bangkok	Lai Châu Province	Tam GJuong,Tam Duong
+8456777	Thị Trấn Mường Tè	22.38067	102.82011	Asia/Bangkok	Lai Châu Province	Thi Tran Muong Te
+8473973	Thị Trấn Tam Sơn	23.0674	104.98926	Asia/Bangkok	Tuyen Quang	Thi Tran Tam Son
+8473987	Thị Trấn Vị Xuyên	22.66762	104.98191	Asia/Bangkok	Tuyen Quang	Thi Tran Vi Xuyen
+8473988	Thị Trấn Việt Lâm	22.62486	104.95988	Asia/Bangkok	Tuyen Quang	Thi Tran Viet Lam
+8474004	Yên Phú	22.73223	105.37145	Asia/Bangkok	Tuyen Quang	Yen Phu
+8474041	Thị Trấn Vinh Quang	22.74085	104.67956	Asia/Bangkok	Tuyen Quang	Thi Tran Vinh Quang
+8474046	Yên Bình	22.40989	104.57949	Asia/Bangkok	Tuyen Quang	Yen Binh
+8476780	Thị Trấn Thông Nông	22.7841	105.9832	Asia/Bangkok	Cao Bằng Province	Thi Tran Thong Nong
+8476898	Thị Trấn Hùng Quốc	22.82898	106.32335	Asia/Bangkok	Cao Bằng Province	Thi Tran Hung Quoc
+8523103	Thị Trấn Vĩnh Lộc	22.1436	105.27192	Asia/Bangkok	Tuyen Quang	Thi Tran Vinh Loc
+8526353	Sơn Thịnh	21.56252	104.5948	Asia/Bangkok	Lao Cai	Son Thinh,Van Chan,Văn Chấn
+8526401	Cổ Phúc	21.75585	104.82768	Asia/Bangkok	Lao Cai	Co Phuc
+8526448	Thị Trấn Yên Thế	22.11075	104.76748	Asia/Bangkok	Lao Cai	Thi Tran Yen The
+8540986	An Phú	10.81591	105.09038	Asia/Ho_Chi_Minh	An Giang	An Phu
+8540990	Phú Mỹ	10.59236	105.35573	Asia/Ho_Chi_Minh	An Giang	Phu My
+8541545	Thị Trấn Phú Mỹ	10.6036	107.054	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Thi Tran Phu My
+8545216	Hát Lót	21.19733	104.10595	Asia/Bangkok	Sơn La Province	Hat Lot,Thi Tran Hat Lot,Thị Trấn Hát Lót
+8549842	Quảng Xương	19.72948	105.78273	Asia/Bangkok	Thanh Hóa Province	Quang Xuong
+8549844	Nông Cống	19.62403	105.64941	Asia/Bangkok	Thanh Hóa Province	Nong Cong
+8549876	Quan Sơn	20.25909	104.94521	Asia/Bangkok	Thanh Hóa Province	Quan Son
+8549965	Yên Cát	19.66327	105.42854	Asia/Bangkok	Thanh Hóa Province	Yen Cat
+8550048	Bút Sơn	19.85797	105.85482	Asia/Bangkok	Thanh Hóa Province	But Son
+8550086	Cành Nàng	20.34803	105.22881	Asia/Bangkok	Thanh Hóa Province	Canh Nang
+8550102	Hậu Lộc	19.91444	105.88615	Asia/Bangkok	Thanh Hóa Province	Hau Loc
+8550248	Triệu Sơn	19.81913	105.60392	Asia/Bangkok	Thanh Hóa Province	Trieu Son
+8550330	Quán Lào	19.97153	105.65106	Asia/Bangkok	Thanh Hóa Province	Quan Lao
+8550371	Hà Trung	20.01285	105.85322	Asia/Bangkok	Thanh Hóa Province	Ha Trung
+8550774	Rừng Thông	19.81906	105.73279	Asia/Bangkok	Thanh Hóa Province	Rung Thong
+8550778	Vạn Hà	19.88659	105.67879	Asia/Bangkok	Thanh Hóa Province	Van Ha
+8551344	Đà Bắc	20.87714	105.25417	Asia/Bangkok	Phu Tho	GJa Bac,Da Bac
+8551391	Mường Khến	20.61441	105.27948	Asia/Bangkok	Phu Tho	Muong Khen
+8551496	Lương Sơn	20.87148	105.52568	Asia/Bangkok	Phu Tho	Luong Son
+8551505	Kỳ Sơn	20.88668	105.35244	Asia/Bangkok	Phu Tho	Ky Son
+8551531	Cao Phong	20.70446	105.32063	Asia/Bangkok	Phu Tho	
+8553243	Me	20.34697	105.83615	Asia/Bangkok	Ninh Binh	
+8553249	Thiên Tồn	20.29905	105.95198	Asia/Bangkok	Ninh Binh	Thien Ton
+8553328	Yên Thịnh	20.16245	106.00697	Asia/Bangkok	Ninh Binh	Yen Thinh
+8554356	Xuân Trường	20.29227	106.33275	Asia/Bangkok	Ninh Binh	Xuan Truong
+8554357	Yên Định	20.20145	106.29578	Asia/Bangkok	Ninh Binh	Yen GJinh,Yen Dinh
+8554466	Hanoi	20.32773	106.01208	Asia/Ho_Chi_Minh	Hanoi	Lam,Lâm
+8554539	Nam Giang	20.33322	106.17754	Asia/Bangkok	Ninh Binh	
+8554560	Cổ Lễ	20.32336	106.26584	Asia/Bangkok	Ninh Binh	Co Le
+8564034	Quế	20.58064	105.87266	Asia/Bangkok	Ninh Binh	Que
+8564068	Vĩnh Trụ	20.5602	106.02812	Asia/Bangkok	Ninh Binh	Vinh Tru
+8564079	Bình Mỹ	20.49121	106.00955	Asia/Bangkok	Ninh Binh	Binh My
+8564088	Thanh Lưu	20.47398	105.95268	Asia/Bangkok	Ninh Binh	Thanh Luu,Thanh Liem,Thanh Liêm
+8569519	Hưng Hà	20.5904	106.22445	Asia/Bangkok	Hưng Yên Province	Hung Ha
+8569541	Vũ Thư	20.43671	106.29116	Asia/Bangkok	Hưng Yên Province	Vu Thu
+8569646	Đông Hưng	20.55651	106.35532	Asia/Bangkok	Hưng Yên Province	GJong Hung,Dong Hung
+8594715	Thị Trấn Tuần Giáo	21.58992	103.42179	Asia/Bangkok	Điện Biên Province	Thi Tran Tuan Giao
+8594716	Mường Ảng	21.51993	103.22294	Asia/Bangkok	Điện Biên Province	Muong Ang,Thi Tran Muong Ang,Thị Trấn Mường Ảng
+8595083	An Lão	20.82294	106.55575	Asia/Bangkok	Hai Phong	An Lao
+8595111	Tiên Lãng	20.72464	106.55391	Asia/Bangkok	Hai Phong	Tien Lang
+8595146	Núi Đối	20.75078	106.66894	Asia/Bangkok	Hai Phong	Nui GJoi,Nui Doi
+8595948	Quảng Hà	21.4506	107.75592	Asia/Bangkok	Quảng Ninh	Quang Ha
+8596004	Trới	21.03141	106.99101	Asia/Bangkok	Quảng Ninh	Troi
+8607120	Thanh Miện	20.78714	106.24623	Asia/Bangkok	Hai Phong	Thanh Mien
+8607137	Nam Sách	20.99205	106.33613	Asia/Bangkok	Hai Phong	Nam Sach
+8607197	Gia Lộc	20.86783	106.3	Asia/Bangkok	Hai Phong	Gia Loc
+8607207	Tứ Kỳ	20.81914	106.40661	Asia/Bangkok	Hai Phong	Tu Ky
+8607221	Thanh Hà	20.89816	106.42612	Asia/Bangkok	Hai Phong	Thanh Ha
+8607234	Phú Thái	20.96278	106.5095	Asia/Bangkok	Hai Phong	Phu Thai
+8607797	Đu	21.73847	105.70388	Asia/Bangkok	Thai Nguyen	GJu,Du
+8607905	Hương Sơn	21.46014	105.97814	Asia/Bangkok	Thai Nguyen	Huong Son
+8607921	Chùa Hang	21.62384	105.84168	Asia/Bangkok	Thai Nguyen	Chua Hang
+8608557	Thanh Thủy	21.17548	105.28388	Asia/Bangkok	Phu Tho	Thanh Thuy
+8608578	Lâm Thao	21.3201	105.29156	Asia/Bangkok	Phu Tho	Lam Thao
+8609125	Mê Linh	21.158	105.739	Asia/Bangkok	Hanoi	Me Linh
+8609160	Hợp Hòa	21.37525	105.54256	Asia/Bangkok	Phu Tho	Hop Hoa
+8612735	Văn Giang	20.94301	105.93119	Asia/Bangkok	Hưng Yên Province	Van Giang
+8612761	Yên Mỹ	20.88557	106.0356	Asia/Bangkok	Hưng Yên Province	Yen My
+8612781	Khoái Châu	20.83912	105.97755	Asia/Bangkok	Hưng Yên Province	Khoai Chau
+8612808	Ân Thi	20.81835	106.09118	Asia/Bangkok	Hưng Yên Province	An Thi
+8612817	Trần Cao	20.72952	106.17971	Asia/Bangkok	Hưng Yên Province	Tran Cao
+8612829	Vương	20.7011	106.11751	Asia/Bangkok	Hưng Yên Province	Vuong
+8615841	Phúc Thọ	21.10345	105.54551	Asia/Bangkok	Hanoi	Phuc Tho
+8615856	Phùng	21.08902	105.65901	Asia/Bangkok	Hanoi	Phung
+8615873	Trôi	21.06953	105.70646	Asia/Bangkok	Hanoi	Troi
+8615881	Quốc Oai	20.99019	105.64088	Asia/Bangkok	Hanoi	Quoc Oai
+8615957	Thường Tín	20.86874	105.86125	Asia/Bangkok	Hanoi	Thuong Tin
+8615973	Phú Xuyên	20.74549	105.91363	Asia/Bangkok	Hanoi	Phu Xuyen
+8616004	Đại Nghĩa	20.68667	105.74471	Asia/Bangkok	Hanoi	GJai Nghia,Dai Nghia
+8616040	Đông Anh	21.13962	105.84926	Asia/Bangkok	Hanoi	GJong Anh,Dong Anh
+8627929	Hưng Nguyên	18.67165	105.62882	Asia/Bangkok	Nghệ An Province	Hung Nguyen
+8646553	Đồng Lê	17.88389	106.02536	Asia/Bangkok	Quang Tri	GJong Le,Dong Le
+8656112	Khe Tre	16.1691	107.71793	Asia/Bangkok	Thừa Thiên Huế Province	
+8656203	Sịa	16.57452	107.51066	Asia/Bangkok	Thừa Thiên Huế Province	Sia
+8656409	Liên Chiểu	16.07272	108.15815	Asia/Ho_Chi_Minh	Da Nang City	Lien Chieu
+8656412	Ngũ Hành Sơn	16.01618	108.25335	Asia/Ho_Chi_Minh	Da Nang City	Ngu Hanh Son
+8668521	Khâm Đức	15.44508	107.79337	Asia/Ho_Chi_Minh	Da Nang City	Kham GJuc,Kham Duc
+8668697	Phú Ninh	15.55473	108.41142	Asia/Ho_Chi_Minh	Da Nang City	Phu Ninh
+8673079	Tây Trà	15.16948	108.35998	Asia/Ho_Chi_Minh	Quang Ngai	Tay Tra
+8675891	Đắk Glei	15.08642	107.73577	Asia/Ho_Chi_Minh	Quang Ngai	GJak Glei,Dak Glei
+8675937	Sa Thầy	14.41377	107.79339	Asia/Ho_Chi_Minh	Quang Ngai	Sa Thay
+8675967	Đắk Hà	14.51345	107.92102	Asia/Ho_Chi_Minh	Quang Ngai	GJak Ha,Dak Ha
+8675975	Đắk Rve	14.50717	108.2473	Asia/Ho_Chi_Minh	Quang Ngai	GJak Rve,Dak Rve
+8695369	Đăk Đoa	13.99501	108.11207	Asia/Ho_Chi_Minh	Gia Lai	GJak GJoa,Dak Doa,Đak Đoa
+8701187	K Bang	14.14453	108.59908	Asia/Ho_Chi_Minh	Gia Lai	
+8701220	Kông Chro	13.77532	108.52558	Asia/Ho_Chi_Minh	Gia Lai	Kong Chro
+8701230	Ia Pa	13.53361	108.45529	Asia/Ho_Chi_Minh	Gia Lai	
+8701288	Chư Sê	13.69153	108.08023	Asia/Ho_Chi_Minh	Gia Lai	Chu Se
+8701301	Chư Prông	13.75684	107.88624	Asia/Ho_Chi_Minh	Gia Lai	Chu Prong
+8701320	Chư Ty	13.80507	107.6961	Asia/Ho_Chi_Minh	Gia Lai	Chu Ty
+8701330	Ia Kha	13.96242	107.84484	Asia/Ho_Chi_Minh	Gia Lai	
+8701345	Phú Hòa	14.10005	107.96896	Asia/Ho_Chi_Minh	Gia Lai	Phu Hoa
+8701374	Kon Dơng	14.03886	108.25011	Asia/Ho_Chi_Minh	Gia Lai	Kon Dong
+8719315	Hai Riêng	12.97908	108.89732	Asia/Ho_Chi_Minh	Dak Lak	Hai Rieng
+8725000	Krông Năng	12.9517	108.34425	Asia/Ho_Chi_Minh	Dak Lak	Krong Nang
+8725113	Krông Kmar	12.5045	108.33288	Asia/Ho_Chi_Minh	Dak Lak	Krong Kmar
+8725127	M’Đrăk	12.74624	108.74281	Asia/Ho_Chi_Minh	Dak Lak	M'GJrak,M'Drak
+8743021	Khánh Vĩnh	12.28355	108.9047	Asia/Ho_Chi_Minh	Khanh Hoa	Khanh Vinh
+8743031	Tô Hạp	12.00582	108.94868	Asia/Ho_Chi_Minh	Khanh Hoa	To Hap
+8743057	Cam Lâm	12.05398	109.16004	Asia/Ho_Chi_Minh	Khanh Hoa	Cam Lam
+8746533	Đắk Mâm	12.45789	107.86246	Asia/Ho_Chi_Minh	Lam Dong	GJak Mam,Dak Mam
+8991425	Thạnh Mỹ	11.76165	108.49473	Asia/Ho_Chi_Minh	Lam Dong	Thanh My
+8991482	Lộc Thắng	11.62836	107.83508	Asia/Ho_Chi_Minh	Lam Dong	Loc Thang
+8991503	Đồng Nai	11.57981	107.36518	Asia/Ho_Chi_Minh	Lam Dong	GJong Nai,Dong Nai
+8991515	Đạ Tẻh	11.51148	107.49092	Asia/Ho_Chi_Minh	Lam Dong	GJa Teh,Da Teh
+8993912	Bác Ái	11.84104	108.90316	Asia/Ho_Chi_Minh	Khanh Hoa	Bac Ai
+8993916	Tân Sơn	11.77521	108.7848	Asia/Ho_Chi_Minh	Khanh Hoa	Tan Son
+8993931	Phước Dân	11.52696	108.92996	Asia/Ho_Chi_Minh	Khanh Hoa	Phuoc Dan
+8998414	Chợ Lầu	11.22158	108.50707	Asia/Ho_Chi_Minh	Lam Dong	Cho Lau
+8998439	Ma Lâm	11.07297	108.12997	Asia/Ho_Chi_Minh	Lam Dong	Ma Lam
+8998450	Thuận Nam	10.85004	107.87864	Asia/Ho_Chi_Minh	Lam Dong	Thuan Nam
+9075694	Tân Phú	11.27221	107.43655	Asia/Ho_Chi_Minh	Dong Nai	Tan Phu
+9075713	Vĩnh An	11.08901	107.03516	Asia/Ho_Chi_Minh	Dong Nai	Vinh An
+9075749	Thống Nhất	10.95055	107.14571	Asia/Ho_Chi_Minh	Dong Nai	Thong Nhat
+9078184	Tân Phú	11.45119	106.86811	Asia/Ho_Chi_Minh	Dong Nai	Tan Phu
+9081295	Tân Châu	11.55202	106.17245	Asia/Ho_Chi_Minh	Tay Ninh	Tan Chau
+9081304	Tân Biên	11.54441	106.01161	Asia/Ho_Chi_Minh	Tay Ninh	Tan Bien
+9081315	Châu Thành	11.31167	106.0295	Asia/Ho_Chi_Minh	Tay Ninh	Chau Thanh
+9081340	Gò Dầu	11.0885	106.26346	Asia/Ho_Chi_Minh	Tay Ninh	Go Dau
+9101346	Tân Hưng	10.83476	105.66135	Asia/Ho_Chi_Minh	Tay Ninh	Tan Hung
+9101373	Vĩnh Hưng	10.89067	105.78495	Asia/Ho_Chi_Minh	Tay Ninh	Vinh Hung
+9101389	Tân Thạnh	10.60666	106.04714	Asia/Ho_Chi_Minh	Tay Ninh	Tan Thanh
+9101395	Thạnh Hóa	10.65744	106.18081	Asia/Ho_Chi_Minh	Tay Ninh	Thanh Hoa
+9101404	Đông Thành	10.89221	106.30614	Asia/Ho_Chi_Minh	Tay Ninh	GJong Thanh,Dong Thanh
+9101411	Hậu Nghĩa	10.89434	106.39695	Asia/Ho_Chi_Minh	Tay Ninh	Hau Nghia
+9113556	Mỹ Phước	10.47711	106.19256	Asia/Ho_Chi_Minh	Dong Thap	My Phuoc
+9113580	Tân Hòa	10.31906	106.71128	Asia/Ho_Chi_Minh	Dong Thap	Tan Hoa
+9280687	Thứ Mười Một	9.61144	104.9465	Asia/Ho_Chi_Minh	An Giang	Thu Muoi Mot
+9290486	Long Hồ	10.19281	106.01229	Asia/Ho_Chi_Minh	Vinh Long	Long Ho
+9531891	Châu Thành	10.30122	106.35701	Asia/Ho_Chi_Minh	Vinh Long	Chau Thanh
+9534523	Nàng Mau	9.75129	105.53448	Asia/Ho_Chi_Minh	Can Tho City	Nang Mau
+9534553	Ngã Sáu	9.92303	105.80542	Asia/Ho_Chi_Minh	Can Tho City	Nga Sau
+9534559	Một Ngàn	9.92402	105.62964	Asia/Ho_Chi_Minh	Can Tho City	Mot Ngan
+9534807	Cù Lao Dung	9.593	106.206	Asia/Ho_Chi_Minh	Can Tho City	Cu Lao Dung
+9534824	Châu Thành	9.7007	105.90202	Asia/Ho_Chi_Minh	Can Tho City	Chau Thanh
+9534829	Huỳnh Hữu Nghĩa	9.63537	105.81165	Asia/Ho_Chi_Minh	Can Tho City	Huynh Huu Nghia
+9643257	Ngọc Hiển	8.65724	105.06021	Asia/Ho_Chi_Minh	Ca Mau	Ngoc Hien
+9645048	Quận Hai	10.79156	106.74948	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Quan Hai,Quan 2,Quận 2
+9645059	Quận Chín	10.8397	106.77093	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Quan Chin,Quan 9,Quận 9
+9645074	Quận Một	10.78069	106.69944	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Quan Mot,Quan 1,Quận 1
+9645075	Quận Phú Nhuận	10.79475	106.6763	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Quan Phu Nhuan
+9645083	Quận Tân Phú	10.78379	106.63704	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Quan Tan Phu
+9645087	Quận Bình Thạnh	10.80325	106.69666	Asia/Ho_Chi_Minh	Ho Chi Minh City (HCMC)	Quan Binh Thanh
+12166276	Quận Lấp Vò	10.35554	105.58125	Asia/Ho_Chi_Minh	Dong Thap	Quan Lap Vo
+12166277	Hoàng Sa	16.83517	112.33873	Asia/Shanghai	Da Nang City	Hoang Sa
+12217190	Huyện Bảo Lâm	11.69958	107.76252	Asia/Ho_Chi_Minh	Lam Dong	Huyen Bao Lam
+12217192	Xã Phúc Thọ	11.80701	108.12875	Asia/Ho_Chi_Minh	Lam Dong	Xa Phuc Tho
+12217193	Thôn Phúc Hưng	11.77227	108.18599	Asia/Ho_Chi_Minh	Lam Dong	Thon Phuc Hung,Thon 1,Thôn 1
+12217194	Thôn Phúc Thanh	11.78706	108.17264	Asia/Ho_Chi_Minh	Lam Dong	Thon Phuc Thanh,Phuc Thanh village,Thon 3,Thôn 3
+12217195	Thôn Phúc Tân	11.79164	108.15629	Asia/Ho_Chi_Minh	Lam Dong	Thon Phuc Tan,Phuc Tan village,Thon 4,Thôn 4
+12217196	Xã Tân Hà	11.73475	108.2023	Asia/Ho_Chi_Minh	Lam Dong	Xa Tan Ha
+12217197	Xã Tân Văn	11.77545	108.22464	Asia/Ho_Chi_Minh	Lam Dong	Xa Tan Van
+12217198	Xã Hoài Đức	11.74475	108.14689	Asia/Ho_Chi_Minh	Lam Dong	Xa Hoai GJuc
+12217199	Xã Tân Thanh	11.7522	108.06967	Asia/Ho_Chi_Minh	Lam Dong	Xa Tan Thanh
+12217200	Xã Đạ K'Nàng	11.89361	108.13481	Asia/Ho_Chi_Minh	Lam Dong	Xa GJa K'Nang
